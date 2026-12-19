@@ -23,3 +23,31 @@ Bot, kullanılan özelliği sağlamak için gereken Discord tanımlayıcıların
 Kullanıcı verileri satılmaz veya reklam amacıyla kullanılmaz; kullanıcı mesajları genel amaçlı yapay zekâ modeli eğitimi için kullanılmaz. Veri erişimi, düzeltme veya silme talebi [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi açılarak iletilebilir.
 
 Şifacı Bot, Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Politikalar, Bot’un özellikleri ya da veri işleme biçimi değiştiğinde güncellenir.
+
+---
+
+# English Version — Şifacı Bot Legal Documents
+
+This repository publishes the **Terms of Service** for Şifacı Bot and the **Privacy Policy** describing what data the Bot processes and why. Both policies are available in Turkish and English on the same page.
+
+## Documents
+
+- [Şifacı Bot Terms of Service](TERMS_OF_SERVICE.md) — usage rules, user and server administrator responsibilities, service limitations, access restrictions, and contact information.
+- [Şifacı Bot Privacy Policy](PRIVACY_POLICY.md) — data processed by the Bot, purposes and disclosures, retention periods, security measures, and data access, correction, and deletion requests.
+
+## Discord Developer Portal URLs
+
+Use these single-document links in the application's **General Information** page. Each page contains both language versions.
+
+| Portal field | URL |
+| --- | --- |
+| Terms of Service URL | <https://github.com/Zayberk/sifaci-legal/blob/main/TERMS_OF_SERVICE.md> |
+| Privacy Policy URL | <https://github.com/Zayberk/sifaci-legal/blob/main/PRIVACY_POLICY.md> |
+
+## Brief policy summary
+
+The Bot processes Discord identifiers, settings, and command or message content only as needed for the feature being used. If a server administrator enables message logging or moderation features, relevant content may be visible to authorized people in the selected channels. Media files are processed temporarily; the Privacy Policy explains retention for invite, moderation, ticket, suggestion, reminder, and server-setting records.
+
+User data is not sold or used for advertising, and user messages are not used to train general-purpose AI models. Requests to access, correct, or delete data can be submitted through a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624).
+
+Şifacı Bot is not operated or endorsed by Discord Inc. These policies are updated when the Bot's features or data practices change.
