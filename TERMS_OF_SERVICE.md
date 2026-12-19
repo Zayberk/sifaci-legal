@@ -37,7 +37,15 @@ Kullanıcı içeriğinin mülkiyeti sende kalır. Bot’u kullanarak, gönderdi�
 
 İçeriğinin hukuka uygun olmasından, onu paylaşma hakkına sahip olmaktan ve üçüncü kişilerin fikrî mülkiyet, gizlilik ve kişilik haklarını ihlal etmemesinden sen sorumlusun. Bot’a hassas kişisel, sağlık, finans veya ödeme bilgileri göndermemelisin.
 
-## 6. Hizmetin sınırları ve sorumluluk reddi
+## 6. Yasa dışı kullanım, hizmet sınırları ve sorumluluk reddi
+
+### Yasa dışı veya kurallara aykırı kullanım
+
+Bot’un bir özelliğinin bulunması, o özelliğin yasa dışı veya Discord kurallarına aykırı amaçlarla kullanılmasına izin vermez ya da böyle bir kullanımı onayladığı anlamına gelmez. Bot’u kullanan kişi; komutları, yüklediği dosyaları, gönderdiği içeriği ve yaptığı işlemleri hukuka, Discord’un koşul ve kurallarına ve üçüncü kişilerin haklarına uygun kullanmaktan sorumludur. Bot hizmetinin sunulması, kullanıcıların içerik veya eylemlerinin onaylandığı anlamına gelmez. Yürürlükteki hukukun izin verdiği ölçüde, kullanıcıların kendi hukuka aykırı kullanımından Bot hizmetinin sağlayıcısı sorumlu değildir.
+
+Bot, kullanıcıların gönderdiği her içeriği veya yaptığı her işlemi önceden incelemez ve bunların hukuka uygun olduğunu garanti etmez. Bir ihlal bildirimi destek sunucusuna iletilebilir; ihlal veya güvenlik riski tespit edilirse ilgili özellik ya da erişim sınırlandırılabilir. Bu bölüm, yürürlükteki zorunlu hukuk uyarınca sınırlandırılamayan sorumlulukları ortadan kaldırmaz.
+
+### Hizmetin niteliği
 
 Bot, mevcut olduğu ölçüde ve **“olduğu gibi”** sunulur. Kesintisiz veya hatasız çalışma, verilerin her durumda kurtarılabilmesi, moderasyon kararlarının doğruluğu ya da her davetin kesin biçimde eşleştirilmesi garanti edilmez. Discord API’si, internet bağlantısı, VPS barındırması, üçüncü taraf kaynaklar, sunucu izinleri ve kullanıcı cihazları hizmeti etkileyebilir.
 
