@@ -2,9 +2,9 @@
 
 **Yürürlük ve son güncelleme tarihi: 20 Aralık 2026**
 
-## 1. Veri sorumlusu ve kapsam
+## 1. Kapsam ve iletişim
 
-Şifacı Bot, Discord üzerinde çalışan bağımsız bir uygulamadır. Bot’u **Zayberk** kullanıcı adıyla hareket eden bireysel geliştirici işletir; Bot Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Gizlilik talepleri için bu politikanın 10. bölümündeki destek kanalını kullanabilirsin.
+Bu politika, Şifacı Bot’un Discord üzerinden sunduğu özellikler sırasında işlediği veriler için geçerlidir. Gizlilik soruları ve veri talepleri için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel bir destek talebi açabilirsin.
 
 Bu politika, Bot’un Discord API’si üzerinden aldığı veya Bot özelliklerini çalıştırmak için ürettiği verileri açıklar. Discord’un kendi hesabın ve Discord hizmetleri hakkında topladığı veriler [Discord Gizlilik Politikası](https://discord.com/privacy) kapsamındadır.
 
@@ -33,7 +33,7 @@ Veriler aşağıdaki amaçlarla, ilgili özellik için gerekli olduğu ölçüde
 5. Hizmetin güvenliğini ve sürekliliğini sağlamak, kötüye kullanımı önlemek, hataları gidermek ve veri silme taleplerini yerine getirmek.
 6. Sunucuya ait toplu kullanım istatistiklerini göstermek.
 
-Bot, Discord API verilerini satmaz veya reklam hedeflemesi için kullanmaz; API verilerini veri simsarı ya da reklam ağıyla paylaşmaz. Kullanıcı mesajları genel amaçlı yapay zekâ veya makine öğrenimi modeli eğitmek için kullanılmaz.
+Bot üzerinden işlenen kullanıcı verileri satılmaz ve reklam amacıyla kullanılmaz. Veriler yalnızca Bot özelliklerini sağlamak ve güvenli çalışmasını sürdürmek için işlenir. Kullanıcı mesajları genel amaçlı yapay zekâ veya makine öğrenimi modeli eğitmek için kullanılmaz.
 
 ## 4. Verilerin kimlerle paylaşılabileceği
 
@@ -43,7 +43,7 @@ Bot, Discord API verilerini satmaz veya reklam hedeflemesi için kullanmaz; API 
 - **GitHub:** Bu politika GitHub’da yayımlanır. GitHub, politika sayfasını ziyaret edenlerin teknik bilgilerini kendi gizlilik politikası kapsamında işleyebilir. Bot’un veritabanı GitHub’a gönderilmez.
 - **Yasal zorunluluk:** Yürürlükteki hukuk gerektirirse gerekli veriler yetkili mercilere açıklanabilir.
 
-Bot, API verilerini reklam veya veri aracılığı amacıyla üçüncü taraflara vermez. Discord ve barındırma hizmetleri verileri farklı ülkelerde işleyebilir; bu hizmetlerin kendi koşulları ve gizlilik politikaları da geçerlidir.
+Discord ve barındırma hizmetleri verileri farklı ülkelerde işleyebilir; bu hizmetlerin kendi koşulları ve gizlilik politikaları da geçerlidir.
 
 ## 5. Saklama süreleri ve silme
 

@@ -4,7 +4,7 @@
 
 ## 1. Taraflar ve kapsam
 
-Bu Hizmet Koşulları, Discord üzerinden sunulan **Şifacı Bot** hizmetini (“Bot”) kullanan kişi (“Kullanıcı”) ile Bot’u işleten bireysel geliştirici (“İşletmeci”) arasındaki kullanım şartlarını düzenler. İşletmeci: **Zayberk** (Discord kullanıcı adı). Bot, Discord Inc. tarafından işletilmez, desteklenmez veya onaylanmış sayılmaz.
+Bu Hizmet Koşulları, Discord üzerinden sunulan **Şifacı Bot** hizmetinin (“Bot”) kullanımını düzenler. Bot, Discord Inc. tarafından işletilmez, desteklenmez veya onaylanmış sayılmaz.
 
 Bot’u bir sunucuya ekleyerek, Bot ile etkileşime girerek veya özelliklerini kullanarak bu koşulları kabul etmiş olursun. [Discord Kullanım Koşulları](https://discord.com/terms), [Topluluk Kuralları](https://discord.com/guidelines), [Geliştirici Koşulları](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service) ve [Geliştirici Politikası](https://support-dev.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy) da geçerlidir. Bu metinler arasında çelişki olması hâlinde Discord’un koşulları ve yürürlükteki zorunlu hukuk hükümleri önceliklidir.
 
@@ -33,7 +33,7 @@ Davet sayacı yalnızca etkinleştirildikten sonra Bot’un gözlemleyebildiği 
 
 ## 5. Kullanıcı içerikleri ve izin
 
-Kullanıcı içeriğinin mülkiyeti sende kalır. Bot’u kullanarak İşletmeciye, içeriğini yalnızca talep ettiğin özelliği sağlamak, gerekli sonucu üretmek, Discord üzerinden iletmek ve ilgili güvenlik/işleyiş kayıtlarını tutmak için sınırlı ve münhasır olmayan bir işleme izni verirsin. Bu izin, özellik için gerekli olduğu ölçüde içeriğin Bot tarafından işlenmesini ve Discord’a gönderilmesini kapsar; içeriğinin satılması veya ilgisiz amaçlarla kullanılması anlamına gelmez. Verilerin işlenişi [Gizlilik Politikası](PRIVACY_POLICY.md) içinde açıklanır.
+Kullanıcı içeriğinin mülkiyeti sende kalır. Bot’u kullanarak, gönderdiğin içeriğin yalnızca talep ettiğin özelliği sağlamak, gerekli sonucu üretmek, Discord üzerinden iletmek ve ilgili güvenlik/işleyiş kayıtlarını tutmak amacıyla işlenmesini kabul edersin. Bu işlem, özellik için gerekli olduğunda içeriğin Discord’a gönderilmesini kapsar; içeriğin satılması veya ilgisiz amaçlarla kullanılması anlamına gelmez. Verilerin işlenişi [Gizlilik Politikası](PRIVACY_POLICY.md) içinde açıklanır.
 
 İçeriğinin hukuka uygun olmasından, onu paylaşma hakkına sahip olmaktan ve üçüncü kişilerin fikrî mülkiyet, gizlilik ve kişilik haklarını ihlal etmemesinden sen sorumlusun. Bot’a hassas kişisel, sağlık, finans veya ödeme bilgileri göndermemelisin.
 
@@ -43,7 +43,7 @@ Bot, mevcut olduğu ölçüde ve **“olduğu gibi”** sunulur. Kesintisiz veya
 
 Bot’un moderasyon ve güvenlik araçları yardımcı araçlardır; sunucu yöneticisinin değerlendirmesinin yerine geçmez. Hesap yaşı veya davet bilgisi tek başına bir kişinin kötü niyetli olduğunu kanıtlamaz. Bot tıbbi, hukuki, finansal veya profesyonel güvenlik danışmanlığı sunmaz.
 
-Yürürlükteki zorunlu hukukun izin verdiği ölçüde İşletmeci; hizmet kesintisi, veri kaybı, kullanıcının veya sunucu yöneticisinin ayarları, üçüncü taraf hizmetlerinin davranışı ya da dolaylı zararlardan sorumlu tutulamaz. Bu hüküm, yasalar uyarınca sınırlandırılamayan hak ve sorumlulukları ortadan kaldırmaz.
+Yürürlükteki zorunlu hukukun izin verdiği ölçüde, Bot hizmetinin sağlayıcısı hizmet kesintisi, veri kaybı, kullanıcı veya sunucu yöneticisinin ayarları, üçüncü taraf hizmetlerinin davranışı ya da dolaylı zararlardan sorumlu tutulamaz. Bu hüküm, yasalar uyarınca sınırlandırılamayan hak ve sorumlulukları ortadan kaldırmaz.
 
 ## 7. Erişimin kısıtlanması ve sona ermesi
 

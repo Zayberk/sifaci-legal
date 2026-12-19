@@ -20,6 +20,6 @@ Uygulamanın **General Information** sayfasında şu bağlantıları kullan:
 
 Bot, kullanılan özelliği sağlamak için gereken Discord tanımlayıcılarını, ayarları ve ilgili komut/içerikleri işler. Sunucu yöneticisi mesaj günlüklerini veya moderasyon özelliklerini açarsa ilgili içerikler seçilen kanallarda yetkili kişilere görünür olabilir. Dönüştürme dosyaları geçici olarak işlenir; davet, moderasyon, bilet, öneri, hatırlatma ve sunucu ayarlarının saklama koşulları Gizlilik Politikası'nda ayrı ayrı açıklanır.
 
-API verileri satılmaz, reklam hedeflemesi için kullanılmaz ve kullanıcı mesajları genel amaçlı yapay zekâ modeli eğitimi için kullanılmaz. Veri erişimi, düzeltme veya silme talebi [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi açılarak iletilebilir.
+Kullanıcı verileri satılmaz veya reklam amacıyla kullanılmaz; kullanıcı mesajları genel amaçlı yapay zekâ modeli eğitimi için kullanılmaz. Veri erişimi, düzeltme veya silme talebi [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi açılarak iletilebilir.
 
-Şifacı Bot bağımsız bir Discord uygulamasıdır; Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Politikalar, Bot’un özellikleri ya da veri işleme biçimi değiştiğinde güncellenir.
+Şifacı Bot, Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Politikalar, Bot’un özellikleri ya da veri işleme biçimi değiştiğinde güncellenir.
