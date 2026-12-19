@@ -1,49 +1,58 @@
 # Şifacı Bot Hizmet Koşulları
 
-**Son güncelleme: 19 Aralık 2026**
+**Yürürlük ve son güncelleme tarihi: 20 Aralık 2026**
 
-## 1. Kapsam ve işletmeci
+## 1. Taraflar ve kapsam
 
-Bu koşullar, Discord üzerinden sunulan Şifacı Bot’un (“Bot”) kullanımı için geçerlidir. Bot’u sunucuya ekleyerek, komutlarını kullanarak veya özelliklerinden yararlanarak bu koşulları kabul etmiş olursun.
+Bu Hizmet Koşulları, Discord üzerinden sunulan **Şifacı Bot** hizmetini (“Bot”) kullanan kişi (“Kullanıcı”) ile Bot’u işleten bireysel geliştirici (“İşletmeci”) arasındaki kullanım şartlarını düzenler. İşletmeci: **Zayberk** (Discord kullanıcı adı). Bot, Discord Inc. tarafından işletilmez, desteklenmez veya onaylanmış sayılmaz.
 
-Bot, bir şirket adına değil, bireysel geliştiricisi tarafından işletilir. İşletmeci: **Şifacı Bot’un bireysel geliştiricisi (Discord: Zayberk)**. Bot, hizmet koşulları ve gizlilikle ilgili iletişim için [Şifacı destek sunucusunu](https://discord.gg/sifa-sifa-1559121995957018624) kullanabilirsin.
+Bot’u bir sunucuya ekleyerek, Bot ile etkileşime girerek veya özelliklerini kullanarak bu koşulları kabul etmiş olursun. [Discord Kullanım Koşulları](https://discord.com/terms), [Topluluk Kuralları](https://discord.com/guidelines), [Geliştirici Koşulları](https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service) ve [Geliştirici Politikası](https://support-dev.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy) da geçerlidir. Bu metinler arasında çelişki olması hâlinde Discord’un koşulları ve yürürlükteki zorunlu hukuk hükümleri önceliklidir.
 
-## 2. Kullanım koşulları
+## 2. Tanımlar
 
-Bot’u kullanırken Discord’un Kullanım Koşulları’na, Topluluk Kuralları’na ve geçerli yasalara uymalısın. Bot’u spam, dolandırıcılık, taciz, izinsiz erişim, güvenlik önlemlerini aşma veya başkalarına zarar verme amacıyla kullanamazsın. Bot’u aşırı yükleyecek, işleyişini bozacak ya da yetkisiz erişim sağlayacak girişimlerde bulunamazsın.
+- **Bot:** Şifacı adıyla Discord üzerinde çalışan uygulama ve sunduğu komutlar, menüler ve diğer özellikler.
+- **Kullanıcı içeriği:** Bot’a gönderdiğin komut girdileri, mesajlar, dosyalar, biletler, öneriler ve diğer içerikler.
+- **Sunucu yöneticisi:** Discord sunucusunda Bot’u ekleme, yapılandırma veya yönetme yetkisi olan kişi.
+- **Hizmet sağlayıcı:** Bot’un çalışması için kullanılan Discord, VPS barındırma hizmeti ve ilgili özelliklerde başvurulan harici bilgi kaynakları.
 
-Medya dönüştürme özelliklerine yalnızca kullanma ve dönüştürme hakkına sahip olduğun dosyaları yükle. Zararlı yazılım, çalıştırılabilir zararlı içerik veya başkalarının haklarını ihlal eden dosyaları gönderme. Dosya kontrolleri riski azaltmaya yardımcı olur; hiçbir çevrim içi sistem tüm zararlı dosyaları veya güvenlik risklerini kesin olarak tespit etmeyi garanti edemez.
+## 3. Uygun kullanım
 
-## 3. Bot özellikleri ve sunucu yönetimi
+Bot’u kullanırken Discord kurallarına, yürürlükteki yasalara ve başkalarının haklarına uymalısın. Bot’u dolandırıcılık, taciz, spam, yetkisiz erişim, güvenlik önlemlerini aşma, hizmeti bozma veya yasa dışı faaliyetler için kullanamazsın. Bot’un çalışmasını engellemeye, API sınırlarını aşmaya ya da başka kullanıcıların verilerine izinsiz erişmeye çalışamazsın.
 
-Bot; moderasyon, günlük kaydı, bilet, rol seçimi, giriş/çıkış duyuruları, davet sayacı, seviye ve ekonomi, hatırlatma, öneri, medya dönüştürme ve benzeri özellikler sunabilir. Bazı özellikler sunucu yöneticilerinin ayarlarına ve Bot’a verdikleri izinlere bağlıdır.
+Bot üzerinden yalnızca paylaşma ve işleme hakkına sahip olduğun içerikleri gönderebilirsin. Medya dönüştürme özelliklerine zararlı yazılım, çalıştırılabilir zararlı içerik veya üçüncü kişilerin haklarını ihlal eden dosyalar yükleyemezsin. Dosya biçimi ve medya kontrolleri riski azaltmaya yardımcı olur; bütün zararlı içeriklerin tespit edileceği garantisi verilemez.
 
-Sunucu yöneticileri Bot’un izinlerinden, özellik ayarlarından, log ve duyuru kanallarından, rol hiyerarşisinden ve Bot’un oluşturduğu mesajları kimlerin görebileceğinden sorumludur. Log özelliği etkinse silinen veya düzenlenen mesajlardan alınan içerik parçaları seçilen log kanalına gönderilebilir.
+Bot senden Discord parolanı, kullanıcı erişim anahtarını veya Discord hesabına giriş bilgilerini istemez. Bu tür bilgileri Bot’a ya da destek talebine gönderme.
 
-Davet sayacı yalnızca Bot’un gözlemleyebildiği ve güvenilir biçimde eşleştirebildiği katılımları kaydedebilir. Sayaç etkinleştirilmeden önceki katılımlar kayda geçmiş olmayabilir. Hesabı 30 günden yeni olan üyeler için gösterilen “şüpheli” işareti yalnızca inceleme amaçlıdır; bu işaret tek başına otomatik ceza uygulanmasına yol açmaz.
+## 4. Özellikler ve sunucu yönetimi
 
-## 4. Kullanıcı içerikleri
+Bot; sunucu yönetimi ve moderasyon, otomatik filtreler, günlük kayıtları, bilet, rol seçimi, giriş/çıkış duyuruları, davet takibi, seviye ve ekonomi, hatırlatma, öneri, profil/alıntı görselleri ve medya dönüştürme gibi özellikler sunabilir. Özellikler sunucu yöneticisinin seçimine, Bot’a verilen izinlere, Discord API’sine ve teknik kullanılabilirliğe bağlıdır. Özellikler önceden bildirim yapılmaksızın değiştirilebilir, geçici olarak kapatılabilir veya sonlandırılabilir.
 
-Gönderdiğin mesaj, dosya, öneri, bilet ve diğer içeriklerin hakları sende kalır. Bot, içerikleri yalnızca talep ettiğin özelliği çalıştırmak, gerekli kayıtları tutmak ve sonucu Discord üzerinden iletmek için işler. İçerikler satılmaz ve kullanıcı mesajları genel amaçlı yapay zekâ modeli eğitmek için kullanılmaz.
+Sunucu yöneticileri Bot’un izinlerini, rol sırasını, kanal görünürlüğünü ve özellik ayarlarını yönetir. Bir sunucuda moderasyon, otomatik işlem, bilet veya günlük kaydı açıldığında ilgili işlemler sunucu ayarlarına göre yürütülebilir. Sunucu yöneticileri bu ayarları ve Bot’un oluşturduğu mesajların kimlerce görülebileceğini kontrol etmekle sorumludur.
 
-Parola, erişim anahtarı veya paylaşmaya yetkili olmadığın hassas bilgileri Bot’a gönderme. Bilet, öneri, itiraz, moderasyon kaydı ve logların görünürlüğü sunucu ayarlarına ve Discord izinlerine bağlıdır.
+Davet sayacı yalnızca etkinleştirildikten sonra Bot’un gözlemleyebildiği ve güvenilir biçimde eşleştirebildiği katılımları kaydedebilir. Hesabı 30 günden yeni üyeler için gösterilen “şüpheli” etiketi yalnızca inceleme uyarısıdır; bu etiket tek başına otomatik yaptırım uygulanmasına neden olmaz.
 
-## 5. Hizmetin niteliği ve sorumluluk reddi
+## 5. Kullanıcı içerikleri ve izin
 
-Bot **“olduğu gibi” ve erişilebilir olduğu ölçüde** sunulur. Kesintisiz çalışma, her komutun her durumda doğru sonuç vermesi, verilerin her koşulda kurtarılabilmesi veya davetlerin tamamının doğru eşleştirilmesi garanti edilmez. Discord API’si, bağlantı sorunları, harici sağlayıcılar, sunucu ayarları ve cihaz farklılıkları hizmeti etkileyebilir.
+Kullanıcı içeriğinin mülkiyeti sende kalır. Bot’u kullanarak İşletmeciye, içeriğini yalnızca talep ettiğin özelliği sağlamak, gerekli sonucu üretmek, Discord üzerinden iletmek ve ilgili güvenlik/işleyiş kayıtlarını tutmak için sınırlı ve münhasır olmayan bir işleme izni verirsin. Bu izin, özellik için gerekli olduğu ölçüde içeriğin Bot tarafından işlenmesini ve Discord’a gönderilmesini kapsar; içeriğinin satılması veya ilgisiz amaçlarla kullanılması anlamına gelmez. Verilerin işlenişi [Gizlilik Politikası](PRIVACY_POLICY.md) içinde açıklanır.
 
-Bot tıbbi, hukuki, finansal veya profesyonel güvenlik danışmanlığı vermez. Moderasyon araçları, davet istatistikleri ve hesap yaşı uyarıları yardımcı göstergelerdir; tek başlarına kesin karar veya kötü niyet kanıtı sayılmamalıdır. Sunucu yöneticileri yaptırım kararlarını kendileri değerlendirir.
+İçeriğinin hukuka uygun olmasından, onu paylaşma hakkına sahip olmaktan ve üçüncü kişilerin fikrî mülkiyet, gizlilik ve kişilik haklarını ihlal etmemesinden sen sorumlusun. Bot’a hassas kişisel, sağlık, finans veya ödeme bilgileri göndermemelisin.
 
-Uygulanabilir hukukun izin verdiği ölçüde işletmeci; hizmet kesintisi, veri kaybı, dolaylı zarar veya üçüncü taraf hizmetlerinin eylemlerinden doğan zararlardan sorumlu tutulamaz. Bu koşullar, emredici hukukla kaldırılamayan hak ve sorumlulukları ortadan kaldırmaz.
+## 6. Hizmetin sınırları ve sorumluluk reddi
 
-## 6. Discord ve üçüncü taraf hizmetleri
+Bot, mevcut olduğu ölçüde ve **“olduğu gibi”** sunulur. Kesintisiz veya hatasız çalışma, verilerin her durumda kurtarılabilmesi, moderasyon kararlarının doğruluğu ya da her davetin kesin biçimde eşleştirilmesi garanti edilmez. Discord API’si, internet bağlantısı, VPS barındırması, üçüncü taraf kaynaklar, sunucu izinleri ve kullanıcı cihazları hizmeti etkileyebilir.
 
-Bot Discord API’sine ve Discord CDN’ine bağlıdır. Bazı özellikler kur bilgisi veya oyun duyuruları için harici kaynaklardan yararlanabilir. Discord ve bu sağlayıcıların kendi koşulları ve gizlilik politikaları geçerlidir. İşletmeci bu hizmetlerin erişilebilirliğini veya çalışma şeklini kontrol etmez.
+Bot’un moderasyon ve güvenlik araçları yardımcı araçlardır; sunucu yöneticisinin değerlendirmesinin yerine geçmez. Hesap yaşı veya davet bilgisi tek başına bir kişinin kötü niyetli olduğunu kanıtlamaz. Bot tıbbi, hukuki, finansal veya profesyonel güvenlik danışmanlığı sunmaz.
 
-## 7. Özelliklerin değiştirilmesi ve erişimin sonlandırılması
+Yürürlükteki zorunlu hukukun izin verdiği ölçüde İşletmeci; hizmet kesintisi, veri kaybı, kullanıcının veya sunucu yöneticisinin ayarları, üçüncü taraf hizmetlerinin davranışı ya da dolaylı zararlardan sorumlu tutulamaz. Bu hüküm, yasalar uyarınca sınırlandırılamayan hak ve sorumlulukları ortadan kaldırmaz.
 
-Güvenlik, kötüye kullanım, Discord API’sindeki değişiklikler veya hizmetin sürdürülememesi nedeniyle Bot’un bir özelliği değiştirilebilir, geçici olarak kapatılabilir ya da sonlandırılabilir. Koşullar güncellendiğinde yeni metin bu dosyada yayımlanır.
+## 7. Erişimin kısıtlanması ve sona ermesi
 
-## 8. İletişim
+Bu koşulları veya Discord kurallarını ihlal eden, Bot’un güvenliğini ya da çalışmasını tehlikeye atan kullanımlar için erişim sınırlandırılabilir. Bot’un hizmeti veya herhangi bir özelliği teknik, güvenlik, yasal ya da operasyonel nedenlerle durdurulabilir. Hizmet sona erdiğinde API verileri yürürlükteki Discord Geliştirici Koşulları ve gizlilik mevzuatı uyarınca silinir; yasal olarak tutulması gereken kayıtlar bu kapsamın dışındadır.
 
-Bot, bu koşullar veya gizlilik hakkında soru ve bildirimler için [Şifacı destek sunucusunda](https://discord.gg/sifa-sifa-1559121995957018624) özel destek talebi açabilirsin.
+## 8. Değişiklikler
+
+Koşullar güncellendiğinde yeni sürüm bu sayfada yayımlanır ve güncelleme tarihi değiştirilir. Değişiklik yürürlüğe girdikten sonra Bot’u kullanmaya devam etmen, yürürlükteki koşulları kabul ettiğin anlamına gelir. Kabul etmiyorsan Bot’u kullanmayı bırakabilir ve sunucu yöneticisinden Bot’u sunucudan kaldırmasını isteyebilirsin.
+
+## 9. İletişim
+
+Bu koşullar, Bot’un işleyişi veya bir ihlal bildirimi hakkında iletişim kurmak için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel bir destek talebi aç. Gizlilik ve veri silme talepleri de aynı kanaldan iletilebilir. Talepleri herkese açık kanallara yazma.

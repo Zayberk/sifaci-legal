@@ -1,65 +1,81 @@
 # Şifacı Bot Gizlilik Politikası
 
-**Son güncelleme: 19 Aralık 2026**
+**Yürürlük ve son güncelleme tarihi: 20 Aralık 2026**
 
-## 1. Veri sorumlusu ve iletişim
+## 1. Veri sorumlusu ve kapsam
 
-Şifacı Bot bir şirket adına değil, bireysel geliştiricisi tarafından işletilir. Veri sorumlusu/işletmeci: **Şifacı Bot’un bireysel geliştiricisi (Discord: Zayberk)**. Gizlilik soruları ve veri talepleri için [Şifacı destek sunucusunda](https://discord.gg/sifa-sifa-1559121995957018624) özel destek talebi açabilirsin. Herkese açık kanallara kişisel bilgilerini yazma.
+Şifacı Bot, Discord üzerinde çalışan bağımsız bir uygulamadır. Bot’u **Zayberk** kullanıcı adıyla hareket eden bireysel geliştirici işletir; Bot Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Gizlilik talepleri için bu politikanın 10. bölümündeki destek kanalını kullanabilirsin.
 
-Bu politika, Bot’un Discord üzerinden sunduğu özellikler için geçerlidir. Discord’un kendi platformunda topladığı veriler ayrıca [Discord’un Gizlilik Politikası](https://discord.com/privacy) kapsamındadır.
+Bu politika, Bot’un Discord API’si üzerinden aldığı veya Bot özelliklerini çalıştırmak için ürettiği verileri açıklar. Discord’un kendi hesabın ve Discord hizmetleri hakkında topladığı veriler [Discord Gizlilik Politikası](https://discord.com/privacy) kapsamındadır.
 
 ## 2. İşlenen veriler
 
-Bot, kullandığın özelliklere göre aşağıdaki bilgileri işleyebilir:
+Bot, yalnızca kullandığın özelliklerin gerektirdiği verileri işler. Özelliğe göre aşağıdaki veri türleri kullanılabilir:
 
-- **Discord kimlik ve sunucu bilgileri:** kullanıcı, sunucu, kanal ve rol kimlikleri; komut için gereken kullanıcı adı, sunucu takma adı ve profil görseli bağlantısı.
-- **Komut ve ayarlar:** komut girdileri, sunucu ve kullanıcı dili, kanal/rol tercihleri, moderasyon ve log ayarları.
-- **Moderasyon ve güvenlik kayıtları:** uyarı, susturma, sunucudan atılma, yasaklama ve itiraz kayıtları; işlem nedeni, ilgili kullanıcı/yetkili kimlikleri ve zaman bilgisi.
-- **Davet ve katılım verileri:** katılan ve davet eden kullanıcıların kimlikleri, eşleştirilebilen davet kodu, katılma/ayrılma ve hesap oluşturulma zamanları. Hesabı 30 günden yeni olan üyeler yalnızca inceleme amacıyla şüpheli olarak işaretlenebilir; bu işaret otomatik ceza oluşturmaz.
-- **Kullanıcı tarafından girilen içerikler:** bilet ve itiraz metinleri, öneriler ve oylar, AFK durumları, hatırlatma metinleri ve özelliklerin çalışması için gereken diğer metinler.
-- **Oyun ve kullanım kayıtları:** seviye/XP, ekonomi bakiyesi ve oyun sonuçları gibi özellik verileri; hata ve hizmet günlükleri.
-- **Toplu istatistikler:** bazı panel göstergeleri için mesaj ve katılım sayıları toplu biçimde saklanır; bu istatistiklerde mesaj metni veya kullanıcı kimliği tutulmaz.
+- **Discord ve sunucu tanımlayıcıları:** Kullanıcı, sunucu, kanal ve rol kimlikleri; etkileşimin tarihi; komut için gereken kullanıcı adı, sunucu takma adı, profil görseli veya hesap oluşturulma tarihi.
+- **Komut girdileri ve ayarlar:** Komut seçenekleri, kullanıcının veya sunucunun dil tercihi, kanal ve rol seçimleri, moderasyon, günlük kaydı, davet sayacı, bilet, otomatik filtre ve diğer sunucu ayarları.
+- **Mesaj ve kullanıcı tarafından gönderilen içerik:** Mesaj içeriği yalnızca ilgili özellik çalışırken işlenebilir. Buna otomatik filtreler ve AFK kontrolü, bilet ve itiraz metinleri, öneriler, hatırlatmalar, alıntı kartı oluşturulması, moderasyon işlemleri ve sunucu yöneticisinin açtığı mesaj günlükleri dahildir. Bot genel amaçlı bir sohbet arşivi oluşturmaz.
+- **Moderasyon kayıtları:** Uyarı, susturma/zaman aşımı, atma veya yasaklama gibi işlemlerin türü, nedeni, ilgili kullanıcı ve yetkili kimlikleri ile işlem tarihleri. Bu kayıtlar ilgili sunucunun yetkilileri tarafından görülebilir.
+- **Davet ve katılım kayıtları:** Davet kodu ve davet eden kişi eşleştirilebildiğinde davet eden ve katılan kullanıcı kimlikleri, katılma/ayrılma zamanı, davet kodu ve hesabın oluşturulma zamanı. Hesabı 30 günden yeni olan üyeler yalnızca inceleme amacıyla şüpheli olarak işaretlenebilir; bu işaret tek başına otomatik yaptırım oluşturmaz.
+- **Bilet, öneri, itiraz ve hatırlatma bilgileri:** Özelliği kullanırken gönderdiğin metin, durum bilgisi, ilgili sunucu/kanal ve kullanıcı kimlikleri. Bilet görüşmeleri Discord’da ilgili bilet kanalında da bulunabilir.
+- **Seviye, ekonomi ve kullanım sayıları:** Özellikleri çalıştırmak için gereken seviye/XP, oyun veya ekonomi kayıtları. İstatistik paneli için mesaj, katılım ve ayrılma sayıları sunucu ve zaman aralığı bazında toplulaştırılır; bu ölçüm kayıtlarında mesaj metni veya mesajı gönderen kullanıcının kimliği saklanmaz.
+- **Medya ve profil görselleri:** Dönüştürme komutuna yüklediğin dosya, dosyanın gerekli teknik bilgileri ve üretilen çıktı; profil/alıntı görseli komutlarında Discord’dan alınan avatar veya afiş. Görseller, istenen sonucu üretmek ve göndermek için işlenir; kalıcı profil görseli arşivi oluşturulmaz.
+- **Teknik kayıtlar:** Hata ve çalışma günlüklerinde tarih, hata ayrıntısı ve sorunu incelemek için gerekli sınırlı teknik bağlam bulunabilir.
 
-Sunucu yöneticisi mesaj günlüğünü etkinleştirmişse, silinen veya düzenlenen mesajların içeriğinden alınan parçalar seçilen log kanalına gönderilebilir. Bu kanalı görebilen kişiler içeriğe erişebilir. Bot genel amaçlı bir mesaj arşivi değildir; log özelliği açıkken bu tür kayıtlar oluşabilir.
+## 3. Verilerin kullanım amaçları
 
-## 3. Medya dosyaları ve görseller
+Veriler aşağıdaki amaçlarla, ilgili özellik için gerekli olduğu ölçüde kullanılır:
 
-Medya dönüştürme komutlarında dosya, işlenmek üzere Bot’un çalıştığı sunucuya geçici olarak indirilir. Uzantı, boyut, dosya biçimi ve medya akışı kontrollerinden sonra çıktı oluşturulup Discord’a gönderilir. Dönüştürülen dosya komutun kullanıldığı kanalda görünür olabilir; kanalı görebilen kişiler dosyaya erişebilir.
+1. Komut ve sunucu özelliklerini sağlamak, sonuçları Discord’da göstermek veya istenen duyuruyu göndermek.
+2. Sunucu yöneticilerinin seçtiği moderasyon, otomatik filtre, günlük kaydı ve erişim ayarlarını uygulamak.
+3. Davet, bilet, öneri, seviye, ekonomi ve hatırlatma özelliklerinin kayıtlarını yürütmek.
+4. Medya dosyasını istenen biçime dönüştürmek ve sonucu Discord’a iletmek.
+5. Hizmetin güvenliğini ve sürekliliğini sağlamak, kötüye kullanımı önlemek, hataları gidermek ve veri silme taleplerini yerine getirmek.
+6. Sunucuya ait toplu kullanım istatistiklerini göstermek.
 
-Girdi ve çıktı dosyaları normal işlem akışında geçici çalışma klasöründen silinir. Bot veya sunucu beklenmedik biçimde kapanırsa silme işlemi kesilebilir; kalan geçici dosyalar daha sonra temizlenebilir. Profil, karşılama ve alıntı görselleri oluşturulurken gereken profil görselleri kalıcı bir profil arşivi oluşturmak için kullanılmaz.
+Bot, Discord API verilerini satmaz veya reklam hedeflemesi için kullanmaz; API verilerini veri simsarı ya da reklam ağıyla paylaşmaz. Kullanıcı mesajları genel amaçlı yapay zekâ veya makine öğrenimi modeli eğitmek için kullanılmaz.
 
-## 4. İşleme amaçları ve veri satışı
+## 4. Verilerin kimlerle paylaşılabileceği
 
-Veriler; talep ettiğin Bot özelliklerini sağlamak, sunucu ayarlarını uygulamak, moderasyon ve güvenlik kayıtlarını yönetmek, hatırlatmaları iletmek, davet ve istatistik özelliklerini çalıştırmak, kötüye kullanımı önlemek, hataları gidermek ve geçerli yasal yükümlülükleri yerine getirmek için işlenir. Uygulanabilir hukuka göre işleme sebebi; talep ettiğin hizmetin sunulması, güvenlik ve hizmetin işletilmesine yönelik meşru menfaat, hukuki yükümlülük veya gerekli olduğu yerde açık rıza olabilir.
+- **Discord:** Komut yanıtları, biletler, moderasyon kayıtları, loglar, davet duyuruları ve oluşturulan dosyalar Discord üzerinden gönderilir. Sunucu kanallarına gönderilen içerikleri, o kanalları görüntüleme izni olan kişiler görebilir.
+- **VPS barındırma sağlayıcısı:** Bot’un çalışması için gereken SQLite veritabanı, teknik günlükler ve işlem sürerken kullanılan geçici dosyalar Bot’un barındırıldığı sunucuda tutulur. Barındırma sağlayıcısı altyapıyı sunarken sınırlı teknik verilere erişebilir.
+- **Harici bilgi kaynakları:** Döviz bilgisi ve ücretsiz oyun duyurusu özellikleri, ilgili istek sırasında ExchangeRate.fun, Frankfurter, Epic Games Store, Steam veya GOG gibi kaynaklardan bilgi alabilir. Bu özellikler için bu kaynaklara Discord kullanıcı kimliği veya mesaj içeriği gönderilmez.
+- **GitHub:** Bu politika GitHub’da yayımlanır. GitHub, politika sayfasını ziyaret edenlerin teknik bilgilerini kendi gizlilik politikası kapsamında işleyebilir. Bot’un veritabanı GitHub’a gönderilmez.
+- **Yasal zorunluluk:** Yürürlükteki hukuk gerektirirse gerekli veriler yetkili mercilere açıklanabilir.
 
-Bot, Discord API verilerini satmaz; kişileri bu verilere göre reklamla hedeflemez ve kullanıcı mesajlarını genel amaçlı yapay zekâ modeli eğitmek için kullanmaz.
+Bot, API verilerini reklam veya veri aracılığı amacıyla üçüncü taraflara vermez. Discord ve barındırma hizmetleri verileri farklı ülkelerde işleyebilir; bu hizmetlerin kendi koşulları ve gizlilik politikaları da geçerlidir.
 
-## 5. Verilere erişebilen hizmetler ve aktarım
+## 5. Saklama süreleri ve silme
 
-- **Discord:** Komut yanıtları, loglar, biletler ve üretilen medya dosyaları Discord’a gönderilebilir. Sunucu yöneticisinin seçtiği kanallardaki içerikleri ilgili kanal üyeleri görebilir.
-- **Bot barındırma hizmeti:** Bot veritabanı, uygulama günlükleri ve geçici dosyalar Bot’un çalıştığı VPS üzerinde tutulur. Barındırma sağlayıcısının sistemleri verileri farklı ülkelerde işleyebilir.
-- **Harici bilgi kaynakları:** Kur özelliği ExchangeRate.fun veya Frankfurter gibi kaynaklardan; oyun duyuruları Epic Games Store, Steam veya GOG kaynaklarından bilgi alabilir. Bu istekler ilgili özellik çalışırken yapılır; sağlayıcıların kendi gizlilik koşulları geçerlidir.
-- **GitHub:** Bu politika GitHub’da yayımlanırsa GitHub, politika dosyasını ziyaret edenlerin bağlantı ve teknik günlük bilgilerini kendi politikası kapsamında işleyebilir. Bot veritabanı GitHub’a aktarılmaz.
+Saklama süresi, verinin türüne ve özelliğin çalışması için gerekip gerekmediğine bağlıdır:
 
-Discord veya barındırma altyapısı nedeniyle veriler bulunduğun ülkenin dışındaki sistemlerde işlenebilir.
+- **Dönüştürme dosyaları:** Başarılı veya hatalı işlem tamamlandığında geçici girdi ve çıktı dosyaları silinir. Bot veya sunucu beklenmedik biçimde kapanırsa temizlik kesilebilir; artakalan geçici öğeler 24 saatten eski olduklarında, normalde altı saatte bir çalışan otomatik temizliğin sonraki turunda silinir. Bot kapalıysa veya dosyaya erişilemiyorsa bu süre uzayabilir.
+- **Teknik günlükler:** 30 günden eski günlük dosyaları otomatik temizliğe alınır.
+- **Toplu istatistikler:** Sunucu ve zaman aralığına göre tutulan mesaj/katılım/ayrılma sayaçları en fazla yaklaşık 370 günlük dönem için saklanır. Bu kayıtlarda mesaj metni veya mesajı gönderen kişinin kimliği bulunmaz.
+- **Hatırlatmalar:** Bekleyen hatırlatmalar teslim edilene veya iptal edilene kadar tutulur. Teslim edilmiş, iptal edilmiş veya başarısız hatırlatmalar 90 gün sonra silinir.
+- **Biletler:** Kapatılan biletlerin varsayılan saklama süresi 5 gündür. Sunucu ayarını yöneten yetkililer bu süreyi 1–30 gün arasında belirleyebilir veya bileti daha uzun süre saklayabilir. Bilet kanalı Discord’daki sunucu izinlerine tabidir.
+- **Moderasyon, davet, itiraz, öneri, seviye/ekonomi kayıtları ve sunucu ayarları:** Bu kayıtlar için tek bir genel otomatik silme süresi yoktur. İlgili özellik çalıştığı ve kayıt gerektiği sürece saklanabilir; bazı özelliklerde sunucu yetkilileri kayıtları silebilir veya sıfırlayabilir. Bu verilerin silinmesini istemek için 10. bölümdeki kanaldan talep ilet.
 
-## 6. Saklama süreleri
+Veri artık Bot’un belirtilen işlevleri için gerekli değilse veya geçerli bir silme talebi geldiyse, yasal saklama zorunluluğu bulunmadığı ölçüde ilgili API verisi gereksiz gecikme olmadan silinir. Bot’un sunucudan kaldırılması yerel veritabanındaki bütün kayıtları kendiliğinden anında silmeyebilir; kaldırma sonrasında silme talebini destek kanalından iletebilirsin. Bot hizmeti tamamen sona ererse, yasal olarak tutulması gerekenler dışında API verileri silinir.
 
-- **Dönüştürme dosyaları:** Normal işlem tamamlandığında silinir. Beklenmedik kapanma temizliği geciktirebilir.
-- **Uygulama günlükleri:** Eski günlük dosyaları yaklaşık 30 gün sonra otomatik temizliğe alınır.
-- **Toplu panel istatistikleri:** Yaklaşık bir yıllık dönem için tutulur; canlı kayıtlar için 370 gün, geçmiş kayıtlar için 365 gün sınırı uygulanır.
-- **Hatırlatmalar:** Teslim, iptal veya başarısızlık sonrasında temizlik süreciyle 90 gün içinde silinir.
-- **Biletler:** Açık biletler kapatılana veya silinene kadar tutulur. Kapatılan biletler varsayılan olarak 5 gün sonra silinir; sunucu ayarı bu süreyi 1–30 gün arasında değiştirebilir. Yetkililer bileti saklarsa daha uzun süre tutulabilir.
-- **Davet, moderasyon/itiraz, öneri, seviye/ekonomi ve sunucu ayarları:** Bu kayıtların bir kısmı için sabit otomatik silme süresi yoktur; özellik kullanılmaya devam ettiği veya kayıt sunucu yöneticisi/işletmeci tarafından silindiği sürece tutulabilir. Bir sunucudan Bot’u kaldırmak tüm kayıtların anında silinmesini sağlamayabilir.
+## 6. Gizlilik ve güvenlik önlemleri
 
-## 7. Güvenlik
+Veritabanı ve çalışma dosyaları Bot’un barındırıldığı sunucuda tutulur; erişim hizmeti işletmek için gerekli hesaplarla sınırlandırılır. Yetkisiz erişim, kayıp veya ifşayı önlemeye yönelik makul teknik ve idari önlemler uygulanır. İnternet üzerinden sunulan hiçbir sistem için mutlak güvenlik garantisi verilemez. Yetkisiz erişim olayı yaşanırsa olayın etkisini azaltmak için işlem yapılır ve Discord’a/kullanıcılara yapılması gereken bildirimler yürürlükteki hukuk ve Discord Geliştirici Koşulları uyarınca gerçekleştirilir.
 
-Veritabanına ve dosyalara erişimi sınırlamak, geçici dosyaları temizlemek ve teknik güvenlik kontrolleri uygulamak için makul önlemler alınır. İnternet üzerinden çalışan hiçbir sistem için mutlak güvenlik garantisi verilemez. Yetkisiz erişim şüpheni destek sunucusundan bildirebilirsin.
+## 7. Kullanıcı talepleri ve hakları
 
-## 8. Haklar ve veri talepleri
+Bulunduğun yerdeki veri koruma mevzuatının tanıdığı ölçüde kişisel verilerine erişme, yanlış bilgileri düzeltme, silme veya işlemeyi kısıtlama ve işlemeye itiraz etme talebinde bulunabilirsin. Talebin için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi aç. Talebin doğrulanabilmesi için Discord kullanıcı kimliğini, ilgili sunucuyu ve silinmesini/düzeltilmesini istediğin kayıt türünü belirt; parola, token veya gereksiz hassas bilgi gönderme.
 
-Bulunduğun yerde geçerli veri koruma mevzuatının tanıdığı ölçüde verilerine erişme, düzeltme, silme veya işlemeyi kısıtlama talebinde bulunabilir ve işlemeye itiraz edebilirsin. Talebin için [Şifacı destek sunucusunda](https://discord.gg/sifa-sifa-1559121995957018624) özel destek talebi aç; ilgili sunucuyu ve kaydı belirt, doğrulama için gerekli asgari bilgiyi paylaş. Bazı sunucu ayarları veya bilet kayıtları için sunucu yöneticisinin başvurması gerekebilir. Discord’da yayımlanmış mesajları veya başka botların tuttuğu kayıtları silmek için ilgili sunucu yöneticisine ya da Discord’a ayrıca başvurman gerekebilir.
+Sunucu ayarları, moderasyon kayıtları veya bilet gibi sunucuya ait veriler için talep sunucu sahibi ya da ilgili yetkili tarafından yapılabilir. Talep incelenirken talepte bulunan kişinin veya sunucunun yetkisi doğrulanabilir. Bot’un Discord’a gönderdiği mesajları, dosyaları veya Discord’un kendi kayıtlarını silmek için ayrıca Discord’un ya da sunucu yöneticisinin işlem yapması gerekebilir. Geçerli bir yasal saklama yükümlülüğü varsa bu yükümlülük kapsamındaki kayıtlar talep üzerine silinemeyebilir.
 
-## 9. Çocuklar ve politika değişiklikleri
+## 8. Çocuklara ilişkin bilgiler
 
-Bot, Discord’un veya bulunduğun yerdeki hukukun asgari yaş koşulunu karşılamayan kişilere yönelik değildir. Politika veya Bot’un veri işleme biçimi değişirse bu dosyanın güncel sürümü yayımlanır.
+Bot, Discord’un ve kullanıcının bulunduğu yerdeki mevzuatın gerektirdiği asgari yaşın altındaki kişilere yönelik değildir. Yaş sınırını karşılamayan bir kişiye ait verinin işlendiğini düşünüyorsan destek sunucusundan bildirimde bulun.
+
+## 9. Politika değişiklikleri
+
+Bot’un özellikleri veya veri işleme biçimi değişirse bu politika güncellenir. Güncel metin bu sayfada yayımlanır; son güncelleme tarihi belgenin başında gösterilir. Bot’u kullanmaya devam etmeden önce güncel metni incelemen önerilir.
+
+## 10. İletişim
+
+Gizlilik soruları, erişim/düzeltme/silme talepleri veya güvenlik bildirimi için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi aç. İlgili talebi herkese açık kanala yazma.
