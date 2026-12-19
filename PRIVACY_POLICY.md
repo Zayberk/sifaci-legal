@@ -79,3 +79,87 @@ Bot’un özellikleri veya veri işleme biçimi değişirse bu politika güncell
 ## 10. İletişim
 
 Gizlilik soruları, erişim/düzeltme/silme talepleri veya güvenlik bildirimi için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi aç. İlgili talebi herkese açık kanala yazma.
+
+---
+
+# English Version — Şifacı Bot Privacy Policy
+
+**Effective and last updated: December 20, 2026**
+
+## 1. Scope and contact
+
+This policy covers data processed when you use features provided by Şifacı Bot on Discord. For privacy questions or data requests, open a private support ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624).
+
+This policy describes data the Bot receives through the Discord API or generates to provide its features. Data Discord collects about your account and use of Discord is covered by [Discord’s Privacy Policy](https://discord.com/privacy).
+
+## 2. Data processed
+
+The Bot processes data required by the features you use. Depending on the feature, this may include:
+
+- **Discord and server identifiers:** User, server, channel, and role IDs; interaction timestamps; and, when needed for a command, usernames, server nicknames, profile images, or account creation dates.
+- **Command inputs and settings:** Command options, user or server language preferences, selected channels and roles, moderation and logging settings, invite-counter settings, ticket settings, automated-filter settings, and other server configuration.
+- **Messages and user-submitted content:** Message content may be processed while a relevant feature is in use. This includes automated filters and AFK checks, ticket and appeal text, suggestions, reminders, quote-card generation, moderation actions, and message logs enabled by a server administrator. The Bot does not create a general-purpose archive of server chats.
+- **Moderation records:** The type and reason for actions such as warnings, timeouts, kicks, and bans, along with the relevant user and moderator IDs and timestamps. These records may be visible to authorized staff in the relevant server.
+- **Invite and membership records:** When an invite code and inviter can be matched, the inviter’s and joining member’s IDs, join and leave times, invite code, and account creation time. Members whose accounts are less than 30 days old may be marked as suspicious for review only; the label alone does not trigger an automatic punishment.
+- **Tickets, suggestions, appeals, and reminders:** Text you submit while using the feature, its status, and related server, channel, and user IDs. Ticket conversations may also appear in the corresponding Discord ticket channel.
+- **Levels, economy, and usage counts:** Level/XP, game, or economy records needed for those features. For the statistics panel, message, join, and leave counts are aggregated by server and time period; those metric records do not store message text or the identity of the message author.
+- **Media and profile images:** A file uploaded for conversion, the technical details needed to process it, and the resulting file; and avatars or banners retrieved from Discord for profile or quote-image commands. Images are processed to produce and deliver the requested result; no permanent profile-image archive is created.
+- **Technical logs:** Runtime and error logs may contain timestamps, error details, and limited technical context needed to investigate issues.
+
+## 3. How data is used
+
+Data is used only as necessary for the relevant feature, including to:
+
+1. Provide commands and server features, show results in Discord, or send requested announcements.
+2. Apply moderation, automated-filter, logging, and access settings selected by server administrators.
+3. Maintain invite, ticket, suggestion, level, economy, and reminder features.
+4. Convert a media file into the requested format and deliver the result through Discord.
+5. Protect the service and keep it operating, prevent abuse, troubleshoot errors, and respond to deletion requests.
+6. Display aggregated usage statistics for a server.
+
+User data processed through the Bot is not sold or used for advertising. It is processed only to provide Bot features and maintain safe operation. User messages are not used to train general-purpose AI or machine-learning models.
+
+## 4. Who may receive data
+
+- **Discord:** Command responses, tickets, moderation records, logs, invite announcements, and generated files are sent through Discord. People with permission to view the relevant server channels may see content posted there.
+- **VPS hosting provider:** The SQLite database, technical logs, and temporary files needed to run the Bot are stored on the server hosting the Bot. The hosting provider may have limited access to technical data while providing its infrastructure.
+- **External information sources:** Currency information and free-game announcements may retrieve information from sources such as ExchangeRate.fun, Frankfurter, Epic Games Store, Steam, or GOG when those features are used. Discord user IDs and message content are not sent to those sources for these features.
+- **GitHub:** This policy is published on GitHub. GitHub may process technical information about visitors to the policy page under its own privacy policy. The Bot’s database is not sent to GitHub.
+- **Legal requirements:** Data may be disclosed to competent authorities when required by applicable law.
+
+Discord and hosting services may process data in countries other than your own. Their own terms and privacy policies also apply.
+
+## 5. Retention and deletion
+
+Retention depends on the type of data and whether it remains necessary for the feature:
+
+- **Conversion files:** Temporary input and output files are deleted when a successful or failed conversion finishes. If the Bot or server stops unexpectedly, cleanup may be interrupted. Leftover temporary items are removed after they are more than 24 hours old, during the next scheduled cleanup, which normally runs every six hours. Cleanup may take longer if the Bot is offline or a file cannot be accessed.
+- **Technical logs:** Log files more than 30 days old are queued for automatic cleanup.
+- **Aggregated statistics:** Message, join, and leave counts stored by server and time period are kept for a rolling period of up to approximately 370 days. These records do not include message text or the identity of the person who sent a message.
+- **Reminders:** Pending reminders are kept until they are delivered or canceled. Delivered, canceled, or failed reminders are deleted after 90 days.
+- **Tickets:** The default retention period for closed tickets is five days. Server staff who manage the settings can choose a period of 1–30 days or save a ticket for longer. Ticket channels remain subject to the server’s Discord permissions.
+- **Moderation, invite, appeal, suggestion, level/economy records, and server settings:** There is no single automatic deletion period for these records. They may be kept while the relevant feature is active and the records remain necessary; server staff can delete or reset records in some features. To request deletion, use the support channel described in Section 10.
+
+When data is no longer needed for the Bot’s stated features or a valid deletion request is received, the relevant API Data will be deleted without undue delay unless the law requires it to be retained. Removing the Bot from a server does not automatically delete every record from the local database immediately; you can submit a deletion request through the support server after removal. If the Bot service ends entirely, API Data will be deleted except for records that must be kept by law.
+
+## 6. Privacy and security measures
+
+The database and working files are stored on the server hosting the Bot, and access is limited to accounts needed to provide the service. Reasonable technical and administrative measures are used to reduce the risk of unauthorized access, loss, or disclosure. No internet-based system can guarantee absolute security. If unauthorized access occurs, steps will be taken to address its effects and any required notices to Discord or users will be made under applicable law and the Discord Developer Terms.
+
+## 7. Your requests and rights
+
+Where data-protection laws that apply to you provide these rights, you may request access to, correction or deletion of your personal data, restriction of its processing, or object to processing. To make a request, open a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624). To help verify and locate the data, provide your Discord user ID, the relevant server, and the type of record you want corrected or deleted. Do not send passwords, tokens, or unnecessary sensitive information.
+
+Requests about server settings, moderation records, or tickets may need to be made by the server owner or an authorized staff member. The requester’s identity or server authority may be verified. Deleting messages or files already sent to Discord, or records controlled by Discord, may also require action by Discord or a server administrator. Records that must be retained by law may not be deleted while that obligation applies.
+
+## 8. Children
+
+The Bot is not directed to people below the minimum age required by Discord or the laws where they live. If you believe data belonging to someone below the applicable minimum age has been processed, report it through the support server.
+
+## 9. Changes to this policy
+
+This policy will be updated if the Bot’s features or data practices change. The current version will be published on this page, and its last-updated date will appear at the top. You should review the current policy before continuing to use the Bot.
+
+## 10. Contact
+
+For privacy questions, access/correction/deletion requests, or security reports, open a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624). Do not post requests in public channels.

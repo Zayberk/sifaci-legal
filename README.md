@@ -1,15 +1,15 @@
 # Şifacı Bot — Yasal Belgeler
 
-Bu depo, Şifacı Bot kullanıcıları için geçerli **Hizmet Koşulları** ile Bot’un hangi verileri hangi amaçlarla işlediğini açıklayan **Gizlilik Politikası**nı yayımlar. Belgeler Türkçe hazırlanmıştır ve Bot’un Discord Developer Portalındaki ilgili alanlarına bağlanmak üzere düzenlenmiştir.
+Bu depo, Şifacı Bot kullanıcıları için geçerli **Hizmet Koşulları** ile Bot’un hangi verileri hangi amaçlarla işlediğini açıklayan **Gizlilik Politikası**nı yayımlar. Her belge Türkçe ve İngilizce metni aynı sayfada içerir.
 
 ## Belgeler
 
-- [Şifacı Bot Hizmet Koşulları](TERMS_OF_SERVICE.md) — Kullanım kuralları, kullanıcı ve sunucu yöneticilerinin sorumlulukları, hizmetin sınırları, erişimin kısıtlanması ve iletişim.
-- [Şifacı Bot Gizlilik Politikası](PRIVACY_POLICY.md) — İşlenen Discord ve sunucu verileri, özelliklere göre veri kullanımı, üçüncü taraflar, saklama süreleri, güvenlik ve erişim/düzeltme/silme talepleri.
+- [Şifacı Bot Hizmet Koşulları / Terms of Service](TERMS_OF_SERVICE.md) — Türkçe ve İngilizce aynı sayfada.
+- [Şifacı Bot Gizlilik Politikası / Privacy Policy](PRIVACY_POLICY.md) — Türkçe ve İngilizce aynı sayfada.
 
 ## Discord Developer Portal bağlantıları
 
-Uygulamanın **General Information** sayfasında şu bağlantıları kullan:
+Uygulamanın **General Information** sayfasında aşağıdaki tekil belge bağlantılarını kullan. Her bağlantı aynı sayfada iki dildeki metni de açar.
 
 | Alan | URL |
 | --- | --- |
