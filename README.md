@@ -20,6 +20,8 @@ Uygulamanın **General Information** sayfasında aşağıdaki tekil belge bağla
 
 Bot, kullanılan özelliği sağlamak için gereken Discord tanımlayıcılarını, ayarları ve ilgili komut/içerikleri işler. Sunucu yöneticisi mesaj günlüklerini veya moderasyon özelliklerini açarsa ilgili içerikler seçilen kanallarda yetkili kişilere görünür olabilir. `/profil` erişebildiği kanal geçmişinden mesaj sayılarını çıkarabilir; üye bazında mesaj sayısı, ses süresi ve kanal kimliklerini tutar, mesaj metnini kaydetmez. Saklama koşulları Gizlilik Politikası'nda açıklanır. Dönüştürme dosyaları geçici olarak işlenir; davet, moderasyon, bilet, öneri, hatırlatma ve sunucu ayarlarının saklama koşulları Gizlilik Politikası'nda ayrı ayrı açıklanır.
 
+Özelleştirilebilir metinler ve form yanıtları güvenlik filtrelerinden geçebilir. Kritik eşleşmelerde Bot sahibine sınırlı olay bilgisi iletilebilir; gönderilen metin ve hassas değer iletilmez. Bot sahibi, kritik bir bildirimden sonra Bot kullanımını elle kısıtlayabilir veya engeli kaldırabilir; bu, Discord sunucusu yasağı değildir. Ayrıntılar Gizlilik Politikası ve Hizmet Koşulları'ndadır.
+
 Kullanıcı verileri satılmaz veya reklam amacıyla kullanılmaz; kullanıcı mesajları genel amaçlı yapay zekâ modeli eğitimi için kullanılmaz. Veri erişimi, düzeltme veya silme talebi [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi açılarak iletilebilir.
 
 Şifacı Bot, Discord Inc. tarafından işletilmez veya onaylanmış sayılmaz. Politikalar, Bot’un özellikleri ya da veri işleme biçimi değiştiğinde güncellenir.
@@ -47,6 +49,8 @@ Use these single-document links in the application's **General Information** pag
 ## Brief policy summary
 
 The Bot processes Discord identifiers, settings, and command or message content only as needed for the feature being used. If a server administrator enables message logging or moderation features, relevant content may be visible to authorized people in the selected channels. `/profil` may count messages from accessible server channel history and stores member-linked message counts, voice time, and channel IDs without saving message text; its retention and deletion terms are described in the Privacy Policy. Media files are processed temporarily; the Privacy Policy also explains retention for invite, moderation, ticket, suggestion, reminder, and server-setting records.
+
+Customizable text and form submissions may be checked by safety filters. A critical match may send limited incident information to the Bot owner, but not the submitted text or sensitive value. After a critical alert, the owner may manually restrict or restore Bot access; this is not a Discord server ban. See the Privacy Policy and Terms of Service for details.
 
 User data is not sold or used for advertising, and user messages are not used to train general-purpose AI models. Requests to access, correct, or delete data can be submitted through a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624).
 

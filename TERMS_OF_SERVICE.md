@@ -17,6 +17,8 @@ Bot’u bir sunucuya ekleyerek, Bot ile etkileşime girerek veya özelliklerini 
 
 ## 3. Uygun kullanım
 
+Özelleştirilebilir metinler ve form yanıtları; bağlantı/davet, hassas numara biçimleri ve kötüye kullanım kalıpları için otomatik olarak denetlenebilir. Otomatik filtre kelime kurallarını tanımlayan alanlar kelime/bağlantı filtresinden muaftır; hassas numara denetimi yine uygulanır. Tek başına IP adresleri bu filtreyle engellenmez. Denetim hatalı eşleşme yapabilir ve her ihlali yakalayacağı garanti edilmez. Kritik eşleşmelerde sınırlı olay bilgisi Bot sahibine bildirilebilir; gönderilen metin veya hassas değer bildirimde paylaşılmaz. Filtreleri aşmaya veya kötüye kullanmaya çalışamazsın.
+
 Bot’u kullanırken Discord kurallarına, yürürlükteki yasalara ve başkalarının haklarına uymalısın. Bot’u dolandırıcılık, taciz, spam, yetkisiz erişim, güvenlik önlemlerini aşma, hizmeti bozma veya yasa dışı faaliyetler için kullanamazsın. Bot’un çalışmasını engellemeye, API sınırlarını aşmaya ya da başka kullanıcıların verilerine izinsiz erişmeye çalışamazsın.
 
 Bot üzerinden yalnızca paylaşma ve işleme hakkına sahip olduğun içerikleri gönderebilirsin. Medya dönüştürme özelliklerine zararlı yazılım, çalıştırılabilir zararlı içerik veya üçüncü kişilerin haklarını ihlal eden dosyalar yükleyemezsin. Dosya biçimi ve medya kontrolleri riski azaltmaya yardımcı olur; bütün zararlı içeriklerin tespit edileceği garantisi verilemez.
@@ -55,6 +57,8 @@ Yürürlükteki zorunlu hukukun izin verdiği ölçüde, Bot hizmetinin sağlay�
 
 ## 7. Erişimin kısıtlanması ve sona ermesi
 
+Kritik bir güvenlik bildiriminden sonra Bot sahibi, bir hesabın yalnızca Bot’u kullanmasını elle engelleyebilir ve daha sonra engeli kaldırabilir. Bu, herhangi bir Discord sunucusundan yasaklama değildir; yalnızca filtre eşleşmesine dayanarak otomatik engelleme uygulanmaz.
+
 Bu koşulları veya Discord kurallarını ihlal eden, Bot’un güvenliğini ya da çalışmasını tehlikeye atan kullanımlar için erişim sınırlandırılabilir. Bot’un hizmeti veya herhangi bir özelliği teknik, güvenlik, yasal ya da operasyonel nedenlerle durdurulabilir. Hizmet sona erdiğinde API verileri yürürlükteki Discord Geliştirici Koşulları ve gizlilik mevzuatı uyarınca silinir; yasal olarak tutulması gereken kayıtlar bu kapsamın dışındadır.
 
 ## 8. Değişiklikler
@@ -85,6 +89,8 @@ By adding the Bot to a server, interacting with it, or using its features, you a
 - **Service Provider:** Discord, the VPS hosting provider used to run the Bot, and external information sources used by certain features.
 
 ## 3. Acceptable use
+
+Customizable text and form submissions may be automatically checked for links/invites, sensitive-number patterns, and abuse indicators. Fields used to define direct AutoMod keyword rules are exempt from keyword/link filtering, but remain subject to sensitive-number checks. Standalone IP addresses are not blocked by this filter. Checks can produce false positives and are not guaranteed to detect every violation. Limited incident information may be sent to the Bot owner for a critical match; the submitted text and sensitive value are not included. You may not try to evade or abuse these checks.
 
 You must comply with Discord’s rules, applicable laws, and the rights of others when using the Bot. You may not use it for fraud, harassment, spam, unauthorized access, bypassing security measures, disrupting a service, or illegal activity. You may not interfere with the Bot, evade API limits, or attempt to access another user’s data without authorization.
 
@@ -123,6 +129,8 @@ The Bot’s moderation and safety tools are aids and do not replace a server adm
 To the extent permitted by mandatory applicable law, the party providing the Bot service is not liable for service interruptions, data loss, settings chosen by a user or server administrator, actions of third-party services, or indirect damages. This provision does not limit rights or liabilities that cannot be limited by law.
 
 ## 7. Restriction and termination
+
+After a critical safety alert, the Bot owner may manually block an account from using the Bot and may later remove that restriction. This is not a ban from any Discord server, and the Bot does not impose it automatically based only on a filter match.
 
 Access may be restricted for use that violates these terms or Discord’s rules, or threatens the Bot’s security or operation. The Bot or any feature may be discontinued for technical, security, legal, or operational reasons. If the service ends, API Data will be deleted in accordance with the applicable Discord Developer Terms and privacy laws, except for records that must be retained by law.
 
