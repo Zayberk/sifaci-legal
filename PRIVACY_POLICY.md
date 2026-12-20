@@ -67,7 +67,7 @@ Veri Bot’un belirtilen işlevleri için gerekli olmaktan çıktığında veya 
 
 ## 6. Gizlilik ve güvenlik önlemleri
 
-Veritabanı ve çalışma dosyaları Bot’un barındırıldığı sunucuda tutulur; erişim hizmeti işletmek için gerekli hesaplarla sınırlandırılır. SQLite veritabanına uygulama düzeyinde şifreleme uygulanmaz; depolama sırasında şifreleme varsa bu, VDS sağlayıcısının ve işletim sistemi disk yapılandırmasının sağladığı korumaya bağlıdır ve Bot tarafından doğrulanmaz. Yetkisiz erişim, kayıp veya ifşayı önlemeye yönelik diğer teknik ve idari önlemler uygulanır. İnternet üzerinden sunulan hiçbir sistem için mutlak güvenlik garantisi verilemez. Yetkisiz erişim olayı yaşanırsa olayın etkisini azaltmak için işlem yapılır ve Discord’a/kullanıcılara yapılması gereken bildirimler yürürlükteki hukuk ve Discord Geliştirici Koşulları uyarınca gerçekleştirilir.
+Veritabanı ve çalışma dosyaları Bot’un barındırıldığı sunucuda tutulur; erişim hizmeti işletmek için gerekli hesaplarla sınırlandırılır. SQLite veritabanına uygulama düzeyinde şifreleme uygulanmaz. VDS disk şifrelemesi de şu anda kapalı olduğundan veriler depolama sırasında şifrelenmez. Yetkisiz erişim, kayıp veya ifşayı önlemeye yönelik diğer teknik ve idari önlemler uygulanır. İnternet üzerinden sunulan hiçbir sistem için mutlak güvenlik garantisi verilemez. Yetkisiz erişim olayı yaşanırsa olayın etkisini azaltmak için işlem yapılır ve Discord’a/kullanıcılara yapılması gereken bildirimler yürürlükteki hukuk ve Discord Geliştirici Koşulları uyarınca gerçekleştirilir.
 
 ## 7. Kullanıcı talepleri ve hakları
 
@@ -158,7 +158,7 @@ When data is no longer needed for the Bot’s stated features or a valid deletio
 
 ## 6. Privacy and security measures
 
-The database and working files are stored on the server hosting the Bot, and access is limited to accounts needed to provide the service. The SQLite database is not encrypted at the application level. Any encryption at rest depends on the VPS provider and operating-system disk configuration and is not verified by the Bot. Other technical and administrative measures are used to reduce the risk of unauthorized access, loss, or disclosure. No internet-based system can guarantee absolute security. If unauthorized access occurs, steps will be taken to address its effects and any required notices to Discord or users will be made under applicable law and the Discord Developer Terms.
+The database and working files are stored on the server hosting the Bot, and access is limited to accounts needed to provide the service. The SQLite database is not encrypted at the application level. VPS disk encryption is also currently disabled, so data is not encrypted at rest. Other technical and administrative measures are used to reduce the risk of unauthorized access, loss, or disclosure. No internet-based system can guarantee absolute security. If unauthorized access occurs, steps will be taken to address its effects and any required notices to Discord or users will be made under applicable law and the Discord Developer Terms.
 
 ## 7. Your requests and rights
 
