@@ -25,8 +25,8 @@ Gizlilik soruları ve veri talepleri için [Şifacı Destek Sunucusu](https://di
 
 ### Ayrıcalıklı Gateway intentlerinin kullanımı
 
-- **Server Members (`GuildMembers`):** Üye katılma, ayrılma ve güncelleme olaylarını alarak giriş/çıkış duyurularını, davet eşleştirmesini ve sunucu üye günlüklerini destekler.
-- **Message Content:** Bot, mesaj tabanlı spam/flood ve büyük harf kontrolleri, sunucu yöneticisinin etkinleştirdiği mesaj düzenleme/silme kayıtları ve mesaj bağlam menülerindeki alıntı/emoji özellikleri için mesaj içeriği alanlarını alıp işleyebilir. İlgili içerik bu özelliklerin çalışması için gerektiğinde işlenir; genel sohbet arşivi oluşturulmaz.
+- **Server Members (`GuildMembers`):** Üye katılma, ayrılma ve güncelleme olaylarını alarak giriş/çıkış duyurularını, davet eşleştirmesini ve sunucu üye günlüklerini destekler. Bazı sunucu paneli istatistiklerinde güncel üye listesi geçici olarak alınarak insan üye/bot sayısı hesaplanır ve geçmiş katılım sayaçları eşleştirilir; bu işlem üye listesi arşivi oluşturmaz.
+- **Message Content:** Bot, sunucu mesajlarından içerik alanlarını mesaj tabanlı spam/flood ve büyük harf kontrolleri için alıp işleyebilir. Sunucu yöneticisi mesaj düzenleme/silme günlüğünü açtığında, bu kayıtlardaki ilgili içerik de işlenebilir. İçerik, bu özelliklerin çalışması için gerektiğinde kullanılır; genel sohbet arşivi oluşturulmaz.
 - **Presence (`GuildPresences`):** Bot bu intenti istemez; kullanıcıların çevrimiçi durumu veya etkinlik bilgisi için erişim kullanmaz.
 
 Bu intentler, gerekli Discord olay ve veri alanlarının alınmasını sağlar; kendi başlarına kalıcı bir sohbet kaydı oluşturmaz.
@@ -96,8 +96,8 @@ The data processed depends on the feature you use:
 
 ### Use of privileged Gateway intents
 
-- **Server Members (`GuildMembers`):** Receives member-join, member-leave, and member-update events to support join/leave announcements, invite matching, and server member logs.
-- **Message Content:** The Bot may receive and process message-content fields for message-based spam/flood and excessive-capitalization checks, message edit/delete logs enabled by server administrators, and quote/emoji features in message context menus. Relevant content is processed as needed for these features; the Bot does not create a general chat archive.
+- **Server Members (`GuildMembers`):** Receives member-join, member-leave, and member-update events to support join/leave announcements, invite matching, and server member logs. For some server dashboard statistics, the current member list is temporarily fetched to calculate human-member/bot counts and reconcile historical join totals; this does not create a member-list archive.
+- **Message Content:** The Bot may receive and process message-content fields from server messages for message-based spam/flood and excessive-capitalization checks. When a server administrator enables message edit/delete logging, the relevant content in those records may also be processed. Content is used as needed for these features; the Bot does not create a general chat archive.
 - **Presence (`GuildPresences`):** The Bot does not request this intent or use access to users’ online status or activity information.
 
 These intents enable receipt of the necessary Discord events and data fields; they do not, by themselves, create a permanent chat record.
