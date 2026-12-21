@@ -1,179 +1,123 @@
 # Şifacı Bot Gizlilik Politikası
 
-**Yürürlük ve son güncelleme tarihi: 20 Aralık 2026**
+**Yürürlük ve son güncelleme: 21 Aralık 2026**
 
 ## 1. Kapsam ve iletişim
 
-Bu politika, Şifacı Bot’un Discord üzerinden sunduğu özellikler kapsamında işlenen veriler için geçerlidir. Gizlilik soruları ve veri talepleri, [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi oluşturularak iletilebilir.
+Bu politika, Şifacı Bot’un (“Bot”) Discord üzerinden sunduğu özellikler sırasında işlediği verileri açıklar. Bot, özellikleri sağlamak ve güvenli biçimde çalıştırmak için gerekli verileri işler; genel amaçlı bir sohbet arşivi oluşturmaz. Discord’un hesabınız ve Discord’u kullanımınız hakkında işlediği veriler [Discord Gizlilik Politikası](https://discord.com/privacy) kapsamındadır.
 
-Bu politika, Bot’un Discord API’si üzerinden aldığı veya özelliklerini çalıştırmak için ürettiği verileri açıklar. Kullanıcı hesabı ve Discord hizmetlerinin kullanımı hakkında Discord tarafından işlenen veriler [Discord Gizlilik Politikası](https://discord.com/privacy) kapsamında açıklanır.
+Gizlilik soruları ve veri talepleri için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi oluşturabilirsiniz.
 
-## 2. İşlenen veriler
+## 2. İşlenen veriler ve kullanım amaçları
 
-Bot, kullanılan özelliğin sağlanması için gerekli verileri işler. Özelliğe bağlı olarak aşağıdaki veri türleri işlenebilir:
+İşlenen veri, kullandığınız özelliğe bağlıdır:
 
-- **Discord ve sunucu tanımlayıcıları:** Kullanıcı, sunucu, kanal ve rol kimlikleri; etkileşimin tarihi; komut için gereken kullanıcı adı, sunucu takma adı, profil görseli veya hesap oluşturulma tarihi.
-- **Komut girdileri ve ayarlar:** Komut seçenekleri, kullanıcı veya sunucu dil tercihleri, kanal ve rol seçimleri, moderasyon ve günlük kaydı ayarları, davet sayacı ve bilet yapılandırması, özel AutoMod kelime kuralları, özelleştirilmiş giriş/çıkış duyuru metinleri ve diğer sunucu ayarları.
-- **Mesaj ve kullanıcı tarafından gönderilen içerik:** Mesaj içeriği yalnızca ilgili özellik çalışırken işlenebilir. Buna otomatik filtreler, AFK durumu ve kullanıcının belirttiği AFK nedeni, bilet ve itiraz metinleri, öneriler, hatırlatmalar, alıntı kartı oluşturulması, moderasyon işlemleri ve sunucu yöneticisinin açtığı mesaj günlükleri dahildir. Bot genel amaçlı bir sohbet arşivi oluşturmaz.
-- **Güvenlik kontrolleri:** Serbest metin alanlarına girilen özelleştirilebilir içerikler, ilgili özellik çalıştırılırken otomatik kontrollerden geçer.
-  - **Kontrollerin kapsamı:** Serbest metin alanlarında bağlantı/davet, hassas numara biçimleri ve kötüye kullanım göstergeleri denetlenir. Otomatik filtrede kelime kuralı tanımlanan alanda kelime/bağlantı kontrolü uygulanmaz; hassas numara kontrolü devam eder. Video, görsel veya emoji kaynağı bağlantısı isteyen komutlar bağlantıları kendi desteklenen kaynak ve biçim kontrolleriyle değerlendirir. Tek başına girilen IP adresleri engellenmez. Kontroller yanlış eşleşme yapabilir ve her ihlali belirleyemeyebilir.
-  - **Teknik kayıtlar:** Reddedilen girişin metin içeriği Bot veritabanına kaydedilmez. Güvenlik olayını izlemek için teknik günlüğe eşleşme kodu, olay zamanı ve kullanıcı ile varsa sunucu kimlikleri yazılır. Günlüklerin saklama süresi 5. bölümde açıklanmıştır.
-  - **Kritik olay bildirimi:** Kritik olarak sınıflandırılan olaylarda, inceleme ve gerektiğinde Bot erişimini elle yönetme amacıyla Bot’un yapılandırılmış işletmecisine hız sınırına tabi özel Discord bildirimi gönderilebilir. Bildirimde Discord’daki görünen kullanıcı adı veya hesap adı ve kullanıcı kimliği, sunucu/kanal adı ve kimliği, komut ya da form/alan kimliği, tespit kategorisi ve kural seviyesi bulunur. Gönderilen metin, eşleşen kelime veya hassas numara bildirimde yer almaz. Filtre eşleşmesi tek başına otomatik erişim engeli oluşturmaz.
-- **Moderasyon kayıtları:** Uyarı, susturma/zaman aşımı, atma veya yasaklama gibi işlemlerin türü, nedeni, ilgili kullanıcı ve yetkili kimlikleri ile işlem tarihleri. Bu kayıtlar ilgili sunucunun yetkilileri tarafından görülebilir.
-- **Davet ve katılım kayıtları:** Davet kodu ve davet eden kişi eşleştirilebildiğinde davet eden ve katılan kullanıcı kimlikleri, katılma/ayrılma zamanı, davet kodu ve hesabın oluşturulma zamanı. Hesabı 30 günden yeni olan üyeler yalnızca inceleme amacıyla şüpheli olarak işaretlenebilir; bu işaret tek başına otomatik yaptırım oluşturmaz.
-- **Bilet, öneri, itiraz ve hatırlatma bilgileri:** Bu özellikler kapsamında gönderilen metin, durum bilgisi ve ilgili sunucu, kanal ve kullanıcı kimlikleri. Bilet görüşmeleri Discord’daki ilgili bilet kanalında da bulunabilir.
-- **Seviye, ekonomi ve kullanım sayıları:** Özellikleri çalıştırmak için gereken seviye/XP, oyun veya ekonomi kayıtları. Sunucu paneli için mesaj, katılım ve ayrılma sayıları toplulaştırılır. `/profil` ve kullanıcı/mesaj menüsündeki istatistik görünümü için Bot, izinlerinin bulunduğu sunucu yazı kanallarındaki mesaj geçmişini sayaç oluşturmak amacıyla okuyabilir. Kullanıcı ve sunucu kimliğiyle günlük mesaj sayısı, ses kanalında geçirilen süre ve kanal kimliği saklanır; aktarımı sürdürebilmek için kanal başına son işlenen mesaj kimliği de tutulabilir. Mesaj metni veya mesaj eki saklanmaz. Uygulama etkinliği ve emoji kullanımı şu anda izlenmez.
-- **Medya ve profil görselleri:** Dönüştürme komutuna yüklenen dosya, dosyanın işlenmesi için gerekli teknik bilgiler ve üretilen çıktı; profil/alıntı görseli komutlarında Discord’dan alınan avatar veya afiş. Görseller, istenen sonucu üretmek ve iletmek için işlenir; kalıcı profil görseli arşivi oluşturulmaz.
-- **Teknik kayıtlar:** Hata ve çalışma günlüklerinde tarih, hata ayrıntısı ve sorunu incelemek için gerekli sınırlı teknik bağlam bulunabilir.
+- **Discord kimlikleri ve etkileşimler:** Kullanıcı, sunucu, kanal ve rol kimlikleri; komut/etkileşim zamanı ve gerektiğinde kullanıcı adı, sunucu takma adı, profil görseli veya hesabın açılış tarihi. Komutları yanıtlamak, ayarları uygulamak ve özellikleri sunmak için kullanılır.
+- **Komutlar, ayarlar ve kullanıcı içeriği:** Komut seçenekleri; dil, kanal ve rol tercihleri; sunucu ayarları; özelleştirilebilir metinler; bilet, itiraz, öneri, hatırlatma ve ilgili özelliklere gönderilen içerik. Mesaj içeriği yalnızca ilgili özellik çalışırken işlenir. Bot genel sohbet geçmişini arşivlemez.
+- **Moderasyon, günlük ve otomatik filtre verileri:** Sunucu yöneticilerinin açtığı özelliklere bağlı olarak işlem türü, neden, ilgili kullanıcı/yetkili kimlikleri ve zaman; filtre ayarları ve ilgili mesaj içeriği. Sunucu yetkilileri, seçilen kayıt kanalındaki mesajları görebilir.
+- **Güvenlik denetimi:** Özelleştirilebilir serbest metinler; bağlantı/davet, hassas numara biçimleri ve kötüye kullanım göstergeleri bakımından otomatik denetlenebilir. Eşleşme yanlış olabilir. Reddedilen metin Bot veritabanına kaydedilmez. Kritik eşleşmede işletmeciye gönderilen özel Discord bildirimi; kullanıcı, sunucu ve kanal kimlik/adlarını, form ve alanı, eşleşme türünü ve kural seviyesini içerebilir; gönderilen metni, eşleşen ifadeyi veya hassas değeri içermez. Yalnızca kritik eşleşme nedeniyle otomatik erişim engeli uygulanmaz.
+- **Kritik eşleşme içeriğinin yerel gösterimi:** Bot etkileşimli bir konsolda çalışıyorsa, kritik eşleşen alanın gönderilen içeriği olay anında o konsolda görüntülenebilir. Uygulama bu içeriği Discord bildirimine, veritabanına veya uygulamanın teknik günlük dosyalarına eklemez. Konsola kimlerin erişebildiğini Bot’u çalıştıran kişi yönetir.
+- **Davet ve katılım:** Davet kodu güvenilir biçimde eşleştirilebildiğinde davet eden ve katılan kullanıcı kimlikleri, katılım/ayrılma zamanı, kod ve hesap açılış zamanı. Hesabı 30 günden yeni üyeler inceleme amacıyla işaretlenebilir; bu işaret tek başına otomatik yaptırım doğurmaz.
+- **Üye etkinliği ve profil istatistikleri:** `/profil` özelliği, Bot’un erişebildiği sunucu metin kanallarındaki mesaj geçmişini sayım amacıyla tarayabilir. Kullanıcı ve sunucuyla ilişkilendirilmiş günlük mesaj sayısı, ses süresi ve kanal kimlikleri; geçmiş taramasını sürdürebilmek için kanal başına son işlenen mesaj kimliği tutulabilir. Mesaj metni ve ekleri kaydedilmez. Uygulama etkinliği ve emoji kullanımı şu anda izlenmez.
+- **Bilet, hatırlatma, seviye ve ekonomi kayıtları:** İlgili özelliklerin çalışması için gereken içerik, durum, sayaç ve kullanıcı/sunucu/kanal kimlikleri.
+- **Medya ve profil görselleri:** Dönüştürme için yüklenen dosya ve oluşturulan çıktı geçici olarak işlenir. Profil veya alıntı kartı özelliklerinde Discord’dan istenen profil görseli/afiş, yalnızca sonucu oluşturmak için alınır; kalıcı görsel arşivi oluşturulmaz.
+- **Teknik günlükler:** Çalışma ve hata kayıtlarında zaman, hata ayrıntıları ve sınırlı teknik bağlam bulunabilir. Güvenlik filtresi günlüklerine eşleşme kodu, zaman ve ilgili kullanıcı/sunucu kimlikleri yazılabilir; gönderilen metin veya hassas değer yazılmaz.
 
-## 3. Verilerin kullanım amaçları
+## 3. Paylaşım ve üçüncü taraflar
 
-Veriler aşağıdaki amaçlarla, ilgili özellik için gerekli olduğu ölçüde kullanılır:
+Veriler aşağıdaki durumlarda ilgili hizmetlere iletilebilir:
 
-1. Komut ve sunucu özelliklerini sağlamak, sonuçları Discord’da göstermek veya istenen duyuruyu göndermek.
-2. Sunucu yöneticilerinin seçtiği moderasyon, otomatik filtre, günlük kaydı ve erişim ayarlarını uygulamak.
-3. Davet, bilet, öneri, seviye, ekonomi ve hatırlatma özelliklerinin kayıtlarını yürütmek.
-4. Medya dosyasını istenen biçime dönüştürmek ve sonucu Discord’a iletmek.
-5. Hizmetin güvenliğini ve sürekliliğini sağlamak, kötüye kullanımı önlemek, hataları gidermek ve veri silme taleplerini yerine getirmek.
-6. Sunucuya ait toplu kullanım istatistiklerini göstermek.
-
-Bot üzerinden işlenen kullanıcı verileri satılmaz ve reklam amacıyla kullanılmaz. Veriler yalnızca Bot özelliklerini sağlamak ve güvenli çalışmasını sürdürmek için işlenir. Kullanıcı mesajları genel amaçlı yapay zekâ veya makine öğrenimi modeli eğitmek için kullanılmaz.
-
-## 4. Verilerin kimlerle paylaşılabileceği
-
-- **Discord:** Komut yanıtları, biletler, moderasyon kayıtları, günlükler, davet duyuruları, oluşturulan dosyalar ve kritik güvenlik bildirimleri Discord üzerinden iletilir. Kritik güvenlik bildirimleri yalnızca Bot’un yapılandırılmış işletmeci hesabına özel mesaj olarak gönderilir. Sunucu kanallarındaki içerikleri, ilgili kanalları görüntüleme izni bulunan kişiler görebilir.
-- **VPS barındırma sağlayıcısı:** Bot’un çalışması için gereken SQLite veritabanı, teknik günlükler ve işlem sürerken kullanılan geçici dosyalar Bot’un barındırıldığı sunucuda tutulur. Barındırma sağlayıcısı altyapıyı sunarken sınırlı teknik verilere erişebilir.
-- **Harici bilgi kaynakları:** Döviz bilgisi ve ücretsiz oyun duyurusu özellikleri, ilgili istek sırasında ExchangeRate.fun, Frankfurter, Epic Games Store, Steam veya GOG gibi kaynaklardan bilgi alabilir. Bu özellikler için bu kaynaklara Discord kullanıcı kimliği veya mesaj içeriği gönderilmez.
-- **Video ve görsel kaynakları:** Kullanıcının video indirme veya sunucuya görsel/emoji ekleme gibi özelliklerde sağladığı bağlantılar, istenen dosyayı almak için Bot’un barındırıldığı sunucudan ilgili platforma veya görsel kaynağına iletilebilir. Desteklenen video kaynakları arasında YouTube, X, Instagram, Facebook, Reddit, TikTok, Vimeo, Dailymotion, Twitch ve Streamable bulunabilir. Kaynak hizmet, bağlantıyı ve standart ağ isteği bilgilerini kendi koşul ve gizlilik uygulamalarına göre işleyebilir. Bot bu isteklerde Discord kullanıcı kimliğini ayrıca göndermez; bağlantının kendi içeriği veya parametreleri kaynağa iletilir.
-- **GitHub:** Bu politika GitHub’da yayımlanır. GitHub, politika sayfasını ziyaret edenlerin teknik bilgilerini kendi gizlilik politikası kapsamında işleyebilir. Bot’un veritabanı GitHub’a gönderilmez.
+- **Discord:** Komut yanıtları, duyurular, biletler, moderasyon kayıtları ve oluşturulan medya Discord’a gönderilebilir. Kanalı görebilen kişiler oradaki Bot mesajlarını görebilir. Kritik güvenlik bildirimi yalnızca Bot işletmecisinin Discord hesabına özel mesaj olarak gönderilir ve gönderilen metni içermez.
+- **Barındırma altyapısı:** Bot’un veritabanı, teknik dosyaları ve geçici medya dosyaları Bot’un çalıştığı sunucuda tutulur. Sunucu sağlayıcısı altyapıyı işletirken teknik verilere erişebilir.
+- **Harici kaynaklar:** Bir özellik dış kaynaktan bilgi veya medya istediğinde Bot ilgili kaynağa istek gönderebilir. Kullanıcının sağladığı medya bağlantısı, dosyayı almak için bağlantının bulunduğu hizmete iletilir. Bu hizmetlerin kendi gizlilik koşulları geçerlidir.
 - **Yasal zorunluluk:** Yürürlükteki hukuk gerektirirse gerekli veriler yetkili mercilere açıklanabilir.
 
-Discord ve barındırma hizmetleri verileri farklı ülkelerde işleyebilir; bu hizmetlerin kendi koşulları ve gizlilik politikaları da geçerlidir.
+Bot verileri satmaz, reklam amacıyla kullanmaz ve kullanıcı mesajlarını genel amaçlı yapay zekâ modeli eğitimi için kullanmaz. Discord ve barındırma sağlayıcıları verileri kendi politikalarına göre, farklı ülkelerde işleyebilir.
 
-## 5. Saklama süreleri ve silme
+## 4. Saklama ve silme
 
-Saklama süresi, verinin türüne ve özelliğin çalışması için gerekip gerekmediğine bağlıdır:
+Veriler, ilgili özellik için gerekli olduğu süre boyunca saklanır. Uygulanan belirli süreler şunlardır:
 
-- **Dönüştürme dosyaları:** Başarılı veya hatalı işlem tamamlandığında geçici girdi ve çıktı dosyaları silinir. Bot veya sunucu beklenmedik biçimde kapanırsa temizlik kesilebilir; artakalan geçici öğeler 24 saatten eski olduklarında, normalde altı saatte bir çalışan otomatik temizliğin sonraki turunda silinir. Bot kapalıysa veya dosyaya erişilemiyorsa bu süre uzayabilir.
+- **Dönüştürme dosyaları:** Başarılı veya başarısız işlem tamamlandığında girdi ve çıktı dosyaları silinir. Beklenmedik kapanmada kalan geçici öğeler, Bot çalışıyorsa ve erişilebiliyorsa, 24 saatten eski olduklarında planlı temizliğin sonraki turunda kaldırılır.
 - **Teknik günlükler:** 30 günden eski günlük dosyaları otomatik temizliğe alınır.
-- **AFK kayıtları:** Kullanıcının AFK durumu, belirttiği neden ve başlangıç zamanı, kullanıcının sonraki mesajı işlendiğinde silinir.
-- **Bot erişim kısıtlamaları:** Kritik güvenlik bildirimindeki işlem düğmeleri aracılığıyla Bot’un yapılandırılmış işletmecisi bir hesabın Bot’u kullanmasını elle kısıtlayabilir veya kısıtlamayı kaldırabilir. Bu işlem Discord sunucusunda yasaklama değildir. Kayıt; ilgili kullanıcının Discord kimliğini, işlemi yapan işletmecinin kimliğini, dahili neden kodunu ve işlem zamanını içerir. Kayıt, işletmeci tarafından kaldırılana veya ilgili veritabanı silinene kadar yerel veritabanında tutulur. Otomatik erişim kısıtlaması uygulanmaz.
-- **Toplu istatistikler:** Sunucu ve zaman aralığına göre tutulan mesaj/katılım/ayrılma sayaçları en fazla yaklaşık 370 günlük dönem için saklanır. `/profil` için kullanıcı kimliğiyle ilişkilendirilen günlük mesaj, ses süresi ve kanal sayaçları, özellik çalıştığı ve tüm zamanlar istatistiği sağlandığı sürece yerel SQLite veritabanında saklanır. Komut ilk kullanıldığında, Bot’un erişebildiği kanal geçmişinden mesaj sayıları geriye dönük sayılabilir. Bu sayaçlarda mesaj metni veya ekleri bulunmaz. Veri talebi için destek sunucusundan özel talep açılabilir.
-- **Hatırlatmalar:** Bekleyen hatırlatmalar teslim edilene veya iptal edilene kadar tutulur. Teslim edilmiş, iptal edilmiş veya başarısız hatırlatmalar 90 gün sonra silinir.
-- **Biletler:** Kapatılan biletlerin varsayılan saklama süresi 5 gündür. Sunucu ayarını yöneten yetkililer bu süreyi 1–30 gün arasında belirleyebilir veya bileti daha uzun süre saklayabilir. Bilet kanalı Discord’daki sunucu izinlerine tabidir.
-- **Moderasyon, davet, itiraz, öneri, seviye/ekonomi kayıtları ve sunucu ayarları:** Bu kayıtlar için tek bir genel otomatik silme süresi yoktur. İlgili özellik çalıştığı ve kayıt gerekli olduğu sürece saklanabilir; bazı özelliklerde sunucu yetkilileri kayıtları silebilir veya sıfırlayabilir. Silme talepleri 10. bölümde belirtilen kanal üzerinden iletilebilir.
+- **AFK kayıtları:** Kullanıcının sonraki mesajı işlendiğinde AFK durumu ve nedeni silinir.
+- **Hatırlatmalar:** Bekleyen kayıtlar teslim veya iptale kadar tutulur; teslim edilmiş, iptal edilmiş ve başarısız kayıtlar 90 gün sonra silinir.
+- **Kapatılan biletler:** Varsayılan süre 5 gündür. Sunucu ayarını yöneten yetkililer süreyi 1–30 gün arasında belirleyebilir veya kaydı daha uzun süre tutabilir.
+- **Sunucu sayaçları:** Toplu mesaj/katılım/ayrılma sayaçları yaklaşık 370 günlük dönem için tutulur.
+- **Profil etkinliği:** Üye bazındaki sayaçlar, tüm zamanlar istatistiğini sağlayabilmek için özellik etkin olduğu sürece tutulabilir. Bu sayaçlarda mesaj metni veya ekleri bulunmaz.
+- **Diğer sunucu kayıtları:** Moderasyon, davet, seviye/ekonomi ve ayar kayıtları için ortak bir otomatik silme süresi yoktur; ilgili özellik için gerekli oldukları sürece saklanabilir ve bazıları sunucu yetkililerince silinebilir veya sıfırlanabilir.
 
-Veri Bot’un belirtilen işlevleri için gerekli olmaktan çıktığında veya geçerli bir silme talebi alındığında, yasal saklama yükümlülüğü bulunmaması koşuluyla ilgili API verileri gereksiz gecikme olmadan silinir. Bot’un sunucudan kaldırılması, yerel veritabanındaki tüm kayıtları kendiliğinden ve derhâl silmeyebilir; kaldırma sonrasında silme talebi destek kanalı üzerinden iletilebilir. Bot hizmeti tamamen sona erdiğinde, yasal olarak tutulması gerekenler dışında API verileri silinir.
+Bot’un sunucudan kaldırılması yerel veritabanındaki kayıtları kendiliğinden hemen silmeyebilir. Silme talepleri destek sunucusundaki özel talep üzerinden iletilebilir. Discord’a gönderilmiş mesajların veya Discord’un kendi kayıtlarının silinmesi için ayrıca Discord ya da sunucu yöneticisinin işlem yapması gerekebilir.
 
-## 6. Gizlilik ve güvenlik önlemleri
+## 5. Güvenlik
 
-Veritabanı ve çalışma dosyaları Bot’un barındırıldığı sunucuda tutulur; erişim hizmeti işletmek için gerekli hesaplarla sınırlandırılır. SQLite veritabanına uygulama düzeyinde şifreleme uygulanmaz. VDS disk şifrelemesi de şu anda kapalı olduğundan veriler depolama sırasında şifrelenmez. Yetkisiz erişim, kayıp veya ifşayı önlemeye yönelik diğer teknik ve idari önlemler uygulanır. İnternet üzerinden sunulan hiçbir sistem için mutlak güvenlik garantisi verilemez. Yetkisiz erişim olayı yaşanırsa olayın etkisini azaltmak için işlem yapılır ve Discord’a/kullanıcılara yapılması gereken bildirimler yürürlükteki hukuk ve Discord Geliştirici Koşulları uyarınca gerçekleştirilir.
+Bot’un SQLite veritabanı uygulama düzeyinde SQLCipher ile şifrelenir. Şifreleme parolası veritabanı dosyasından ayrı olarak işletim sistemi kullanıcı ortamında tutulur. Bot’un çalışma hesabına ve dosyalarına erişim, hizmeti yürütmek için gereken hesaplarla sınırlandırılır. Bu önlemler riski azaltır ancak her türlü yetkisiz erişimi veya veri kaybını önleyeceği garanti edilemez.
 
-## 7. Kullanıcı talepleri ve hakları
+## 6. Talepler ve politika değişiklikleri
 
-Uygulanabilir veri koruma mevzuatının tanıdığı ölçüde kişisel verilere erişim, yanlış bilgilerin düzeltilmesi veya silinmesi, işlemenin kısıtlanması ya da işlemeye itiraz edilmesi talep edilebilir. Başvuru için [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi oluşturulabilir. Başvurunun doğrulanması ve ilgili kaydın bulunabilmesi için Discord kullanıcı kimliği, ilgili sunucu ve talep edilen kayıt türü belirtilmelidir. Parola, token veya talep için gerekli olmayan hassas bilgiler paylaşılmamalıdır.
+Uygulanabilir mevzuat kapsamında verilerinize erişme, yanlış bilgileri düzeltme veya silme talebinde bulunabilirsiniz. Başvuru için destek sunucusunda özel talep açın; ilgili Discord kullanıcı kimliğini, sunucuyu ve kayıt türünü belirtin. Sunucuya ait ayarlar, moderasyon kayıtları ve biletler için başvurunun sunucu sahibi veya yetkili bir görevli tarafından yapılması gerekebilir. Doğrulama ve yürürlükteki saklama yükümlülükleri uygulanır.
 
-Sunucu ayarları, moderasyon kayıtları veya biletler gibi sunucuya ait veriler için başvurunun sunucu sahibi ya da yetkili bir görevli tarafından yapılması gerekebilir. Başvuru sırasında kişinin kimliği veya sunucu üzerindeki yetkisi doğrulanabilir. Bot’un Discord’a gönderdiği mesajların, dosyaların veya Discord tarafından tutulan kayıtların silinmesi için Discord ya da sunucu yöneticisinin ayrıca işlem yapması gerekebilir. Yasal saklama yükümlülüğü bulunan kayıtlar, bu yükümlülük devam ettiği sürece silinemeyebilir.
-
-## 8. Çocuklara ilişkin bilgiler
-
-Bot, Discord’un ve kullanıcının bulunduğu yerdeki mevzuatın gerektirdiği asgari yaşın altındaki kişilere yönelik değildir. Uygulanabilir yaş sınırını karşılamayan bir kişiye ait verinin işlendiği düşünülüyorsa destek sunucusu üzerinden bildirim yapılabilir.
-
-## 9. Politika değişiklikleri
-
-Bot’un özellikleri veya veri işleme biçimi değiştiğinde bu politika güncellenir. Güncel metin bu sayfada yayımlanır ve son güncelleme tarihi belgenin başında gösterilir. Kullanımdan önce güncel politikanın incelenmesi önerilir.
-
-## 10. İletişim
-
-Gizlilik soruları, erişim/düzeltme/silme talepleri veya güvenlik bildirimleri [Şifacı Destek Sunucusu](https://discord.gg/sifa-sifa-1559121995957018624) üzerinden özel destek talebi oluşturularak iletilebilir. Bu talepler herkese açık kanallarda paylaşılmamalıdır.
+Bot’un özellikleri veya veri işleme biçimi değişirse politika güncellenir; güncel tarih bu sayfanın başında gösterilir.
 
 ---
 
-# English Version — Şifacı Bot Privacy Policy
+# Şifacı Bot Privacy Policy
 
-**Effective and last updated: December 20, 2026**
+**Effective and last updated: December 21, 2026**
 
 ## 1. Scope and contact
 
-This policy covers data processed when you use features provided by Şifacı Bot on Discord. For privacy questions or data requests, open a private support ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624).
+This policy describes data processed when you use features provided by Şifacı Bot (the “Bot”) on Discord. The Bot processes data needed to provide its features and operate safely; it does not create a general-purpose chat archive. Data Discord processes about your account and use of Discord is covered by [Discord’s Privacy Policy](https://discord.com/privacy).
 
-This policy describes data the Bot receives through the Discord API or generates to provide its features. Data Discord collects about your account and use of Discord is covered by [Discord’s Privacy Policy](https://discord.com/privacy).
+For privacy questions or data requests, open a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624).
 
-## 2. Data processed
+## 2. Data processed and purposes
 
-The Bot processes data required by the features you use. Depending on the feature, this may include:
+The data processed depends on the feature you use:
 
-- **Discord and server identifiers:** User, server, channel, and role IDs; interaction timestamps; and, when needed for a command, usernames, server nicknames, profile images, or account creation dates.
-- **Command inputs and settings:** Command options, user or server language preferences, selected channels and roles, moderation and logging settings, invite-counter and ticket configuration, custom AutoMod keyword rules, customized join/leave announcement text, and other server settings.
-- **Messages and user-submitted content:** Message content may be processed while a relevant feature is in use. This includes automated filters, AFK status and the reason entered by a user, ticket and appeal text, suggestions, reminders, quote-card generation, moderation actions, and message logs enabled by a server administrator. The Bot does not create a general-purpose archive of server chats.
-- **Security checks:** Custom text entered into free-text fields is automatically checked while the relevant feature is used.
-  - **Scope:** Free-text fields are checked for links/invites, sensitive-number patterns, and abuse indicators. Keyword/link checks do not apply to fields used to define AutoMod keyword rules; sensitive-number checks remain active. Commands that explicitly accept a media or image URL apply their own supported-source and format checks. Standalone IP addresses are not blocked. Checks may produce false positives and may not identify every violation.
-  - **Technical records:** The Bot does not save rejected text in its database. To track a security event, the technical log records the finding code, event time, and user and, when available, server identifiers. The retention period for technical logs is described in Section 5.
-  - **Critical-event notice:** For events classified as critical, a rate-limited private Discord notification may be sent to the Bot’s configured operator to review the event and, if warranted, manage Bot access manually. It contains the account’s Discord display name or username and user ID, server/channel names and IDs, command or form/field identifiers, finding category, and rule level. The submitted text, matched term, and sensitive number are not included. A filter match alone does not automatically restrict access.
-- **Moderation records:** The type and reason for actions such as warnings, timeouts, kicks, and bans, along with the relevant user and moderator IDs and timestamps. These records may be visible to authorized staff in the relevant server.
-- **Invite and membership records:** When an invite code and inviter can be matched, the inviter’s and joining member’s IDs, join and leave times, invite code, and account creation time. Members whose accounts are less than 30 days old may be marked as suspicious for review only; the label alone does not trigger an automatic punishment.
-- **Tickets, suggestions, appeals, and reminders:** Text you submit while using the feature, its status, and related server, channel, and user IDs. Ticket conversations may also appear in the corresponding Discord ticket channel.
-- **Levels, economy, and usage counts:** Level/XP, game, or economy records needed for those features. Server dashboard message, join, and leave totals are aggregated. For `/profil` and its user/message context menus, the Bot may read message history in server text channels it can access to count messages. It stores daily message counts, voice-channel time, and channel IDs associated with user and server IDs; it may also retain the last processed message ID per channel to resume the import. It does not store message text or attachments. App activity and emoji usage are not currently tracked.
-- **Media and profile images:** A file uploaded for conversion, the technical details needed to process it, and the resulting file; and avatars or banners retrieved from Discord for profile or quote-image commands. Images are processed to produce and deliver the requested result; no permanent profile-image archive is created.
-- **Technical logs:** Runtime and error logs may contain timestamps, error details, and limited technical context needed to investigate issues.
+- **Discord identifiers and interactions:** User, server, channel, and role IDs; command/interaction times; and, when needed, usernames, server nicknames, profile images, or account creation dates. These support commands, settings, and Bot features.
+- **Commands, settings, and user content:** Command options; language, channel, and role choices; server settings; customized text; and content submitted through tickets, appeals, suggestions, reminders, and related features. Message content is processed only while a relevant feature is in use. The Bot does not archive general server chat.
+- **Moderation, logs, and automated filters:** Depending on server settings, action type and reason, relevant user/moderator IDs and timestamps, filter settings, and related message content. Server staff may see records posted in a selected logging channel.
+- **Safety checks:** Custom free-text input may be checked for links/invites, sensitive-number patterns, and abuse indicators. A match may be incorrect. Rejected text is not saved in the Bot database. A private Discord notice to the operator for a critical match may include the user, server, and channel names/IDs, form and field, finding category, and rule level; it does not include the submitted text, matched phrase, or sensitive value. A critical match alone does not automatically block access.
+- **Local display of critical matches:** If the Bot is running in an interactive console, the submitted content of a critically matched field may be displayed there when the event occurs. The application does not add this content to a Discord notice, its database, or its technical log files. The person operating the Bot controls access to that console.
+- **Invites and membership:** When an invite code can be matched reliably, the inviter’s and joining member’s IDs, join/leave times, invite code, and account creation time. Accounts less than 30 days old may be flagged for review; the flag alone does not cause an automatic penalty.
+- **Member activity and profile statistics:** The `/profil` feature may scan message history in server text channels accessible to the Bot to count messages. Daily message counts, voice time, and channel IDs associated with a user and server may be stored; the last processed message ID per channel may be kept to resume history processing. Message text and attachments are not saved. App activity and emoji usage are not currently tracked.
+- **Tickets, reminders, levels, and economy:** Content, status, counters, and user/server/channel IDs needed to operate the relevant feature.
+- **Media and profile images:** Uploaded conversion files and generated outputs are processed temporarily. Avatars or banners retrieved from Discord for profile or quote-card features are used to create the requested result; no permanent image archive is created.
+- **Technical logs:** Runtime and error logs may contain timestamps, error details, and limited technical context. Safety-filter logs may contain a finding code, time, and relevant user/server IDs, but not submitted text or sensitive values.
 
-## 3. How data is used
+## 3. Sharing and third parties
 
-Data is used only as necessary for the relevant feature, including to:
+Data may be sent to the following services when needed:
 
-1. Provide commands and server features, show results in Discord, or send requested announcements.
-2. Apply moderation, automated-filter, logging, and access settings selected by server administrators.
-3. Maintain invite, ticket, suggestion, level, economy, and reminder features.
-4. Convert a media file into the requested format and deliver the result through Discord.
-5. Protect the service and keep it operating, prevent abuse, troubleshoot errors, and respond to deletion requests.
-6. Display aggregated usage statistics for a server.
-
-User data processed through the Bot is not sold or used for advertising. It is processed only to provide Bot features and maintain safe operation. User messages are not used to train general-purpose AI or machine-learning models.
-
-## 4. Who may receive data
-
-- **Discord:** Command responses, tickets, moderation records, logs, invite announcements, generated files, and critical safety alerts are transmitted through Discord. Critical safety alerts are sent as private messages only to the Bot’s configured operator account. People with permission to view a server channel may see content posted there.
-- **VPS hosting provider:** The SQLite database, technical logs, and temporary files needed to run the Bot are stored on the server hosting the Bot. The hosting provider may have limited access to technical data while providing its infrastructure.
-- **External information sources:** Currency information and free-game announcements may retrieve information from sources such as ExchangeRate.fun, Frankfurter, Epic Games Store, Steam, or GOG when those features are used. Discord user IDs and message content are not sent to those sources for these features.
-- **Video and image sources:** For features that retrieve a video or an image/emoji from a URL supplied by a user, the Bot may send a request from its hosting server to the relevant platform or image host to obtain the requested file. Supported video sources may include YouTube, X, Instagram, Facebook, Reddit, TikTok, Vimeo, Dailymotion, Twitch, and Streamable. The source service may process the URL and standard network-request information under its own terms and privacy practices. The Bot does not separately send a Discord user ID with these requests; the URL and its parameters are sent as provided.
-- **GitHub:** This policy is published on GitHub. GitHub may process technical information about visitors to the policy page under its own privacy policy. The Bot’s database is not sent to GitHub.
+- **Discord:** Command responses, announcements, tickets, moderation records, and generated media may be sent through Discord. People who can view a channel can see Bot messages posted there. Critical safety notices are sent as private messages only to the Bot operator’s Discord account and do not contain submitted text.
+- **Hosting infrastructure:** The database, technical files, and temporary media files are held on the server where the Bot runs. The hosting provider may access technical data as needed to operate its infrastructure.
+- **External sources:** When a feature requests information or media from an external source, the Bot may send a request to that source. A media link provided by a user is sent to the service hosting the file so it can be retrieved. Those services’ own privacy terms apply.
 - **Legal requirements:** Data may be disclosed to competent authorities when required by applicable law.
 
-Discord and hosting services may process data in countries other than your own. Their own terms and privacy policies also apply.
+The Bot does not sell data or use it for advertising, and user messages are not used to train general-purpose AI models. Discord and hosting providers may process data in other countries under their own policies.
 
-## 5. Retention and deletion
+## 4. Retention and deletion
 
-Retention depends on the type of data and whether it remains necessary for the feature:
+Data is retained for as long as it is needed for the relevant feature. The following periods apply:
 
-- **Conversion files:** Temporary input and output files are deleted when a successful or failed conversion finishes. If the Bot or server stops unexpectedly, cleanup may be interrupted. Leftover temporary items are removed after they are more than 24 hours old, during the next scheduled cleanup, which normally runs every six hours. Cleanup may take longer if the Bot is offline or a file cannot be accessed.
-- **Technical logs:** Log files more than 30 days old are queued for automatic cleanup.
-- **AFK records:** A user’s AFK status, entered reason, and start time are deleted when the user’s next message is processed.
-- **Bot access restrictions:** Through the controls in a critical safety alert, the Bot’s configured operator may manually restrict an account’s access to the Bot or remove the restriction later. This is not a ban from a Discord server. The record contains the affected user’s Discord ID, the operator’s ID, an internal reason code, and the action time. It remains in the local database until the operator removes it or the relevant database is deleted. No restriction is applied automatically.
-- **Aggregated statistics:** Server-level message, join, and leave counts are kept for a rolling period of up to approximately 370 days. Member activity counters used by `/profil` are retained in the local SQLite database while the feature operates to support all-time statistics. When the command is first used, message counts may be backfilled from channel history accessible to the Bot. Records include counts and channel IDs, not message text or attachments. A data request can be submitted through the support server.
-- **Reminders:** Pending reminders are kept until they are delivered or canceled. Delivered, canceled, or failed reminders are deleted after 90 days.
-- **Tickets:** The default retention period for closed tickets is five days. Server staff who manage the settings can choose a period of 1–30 days or save a ticket for longer. Ticket channels remain subject to the server’s Discord permissions.
-- **Moderation, invite, appeal, suggestion, level/economy records, and server settings:** There is no single automatic deletion period for these records. They may be kept while the relevant feature is active and the records remain necessary; server staff can delete or reset records in some features. To request deletion, use the support channel described in Section 10.
+- **Conversion files:** Input and output files are deleted when a successful or failed operation finishes. If the Bot stops unexpectedly, leftover temporary items are removed after they are more than 24 hours old during the next scheduled cleanup, provided the Bot is running and the files are accessible.
+- **Technical logs:** Log files older than 30 days are queued for automatic cleanup.
+- **AFK records:** AFK status and reason are deleted when the user’s next message is processed.
+- **Reminders:** Pending records remain until delivery or cancellation; delivered, canceled, and failed records are deleted after 90 days.
+- **Closed tickets:** The default retention period is five days. Server staff who manage the settings may choose 1–30 days or retain a record for longer.
+- **Server counters:** Aggregated message, join, and leave counters are retained for a period of approximately 370 days.
+- **Profile activity:** Member-level counters may be retained while the feature operates to support all-time statistics. They do not contain message text or attachments.
+- **Other server records:** There is no single automatic deletion period for moderation, invite, level/economy, and settings records. They may be kept while needed for the relevant feature; server staff can delete or reset some records.
 
-When data is no longer needed for the Bot’s stated features or a valid deletion request is received, the relevant API Data will be deleted without undue delay unless the law requires it to be retained. Removing the Bot from a server does not automatically delete every record from the local database immediately; you can submit a deletion request through the support server after removal. If the Bot service ends entirely, API Data will be deleted except for records that must be kept by law.
+Removing the Bot from a server may not immediately delete records from its local database. Deletion requests can be submitted through a private support ticket. Deleting messages sent to Discord or records held by Discord may also require action by Discord or a server administrator.
 
-## 6. Privacy and security measures
+## 5. Security
 
-The database and working files are stored on the server hosting the Bot, and access is limited to accounts needed to provide the service. The SQLite database is not encrypted at the application level. VPS disk encryption is also currently disabled, so data is not encrypted at rest. Other technical and administrative measures are used to reduce the risk of unauthorized access, loss, or disclosure. No internet-based system can guarantee absolute security. If unauthorized access occurs, steps will be taken to address its effects and any required notices to Discord or users will be made under applicable law and the Discord Developer Terms.
+The Bot’s SQLite database is encrypted at the application level with SQLCipher. The encryption password is kept separately from the database file in the operating-system user environment. Access to the Bot’s running account and files is limited to accounts needed to operate the service. These measures reduce risk but cannot guarantee prevention of all unauthorized access or data loss.
 
-## 7. Your requests and rights
+## 6. Requests and policy changes
 
-Where applicable data-protection law provides these rights, requests may be made to access, correct, or delete personal data, restrict its processing, or object to processing. Submit a private support ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624). To verify the request and locate the relevant record, include the Discord user ID, relevant server, and record type. Do not provide passwords, tokens, or sensitive information that is not needed for the request.
+Where applicable law provides, you may request access to your data, correction of inaccurate data, or deletion. Open a private ticket in the support server and identify the relevant Discord user ID, server, and record type. Requests concerning server settings, moderation records, or tickets may need to come from the server owner or an authorized staff member. Verification and applicable retention obligations may apply.
 
-Requests concerning server settings, moderation records, or tickets may need to be submitted by the server owner or an authorized staff member. The requester’s identity or authority within the server may be verified. Removing messages or files already sent to Discord, or records controlled by Discord, may require action by Discord or a server administrator. Records subject to a legal retention obligation may not be deleted while that obligation applies.
-
-## 8. Children
-
-The Bot is not directed to people below the minimum age required by Discord or applicable local law. Suspected processing of data belonging to a person below the applicable minimum age may be reported through the support server.
-
-## 9. Changes to this policy
-
-This policy will be updated when the Bot’s features or data practices change. The current version and its last-updated date will be published on this page. Users are encouraged to review the current policy before using the Bot.
-
-## 10. Contact
-
-Privacy questions, access/correction/deletion requests, and security reports may be submitted through a private ticket in the [Şifacı Support Server](https://discord.gg/sifa-sifa-1559121995957018624). Such requests should not be posted in public channels.
+This policy will be updated when the Bot’s features or data practices change. The current date is shown at the top of this page.
