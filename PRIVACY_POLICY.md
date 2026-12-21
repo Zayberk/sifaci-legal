@@ -23,6 +23,14 @@ Gizlilik soruları ve veri talepleri için [Şifacı Destek Sunucusu](https://di
 - **Medya ve profil görselleri:** Dönüştürme için yüklenen dosya ve oluşturulan çıktı geçici olarak işlenir. Profil veya alıntı kartı özelliklerinde Discord’dan istenen profil görseli/afiş, yalnızca sonucu oluşturmak için alınır; kalıcı görsel arşivi oluşturulmaz.
 - **Teknik günlükler:** Çalışma ve hata kayıtlarında zaman, hata ayrıntıları ve sınırlı teknik bağlam bulunabilir. Güvenlik filtresi günlüklerine eşleşme kodu, zaman ve ilgili kullanıcı/sunucu kimlikleri yazılabilir; gönderilen metin veya hassas değer yazılmaz.
 
+### Ayrıcalıklı Gateway intentlerinin kullanımı
+
+- **Server Members (`GuildMembers`):** Üye katılma, ayrılma ve güncelleme olaylarını alarak giriş/çıkış duyurularını, davet eşleştirmesini ve sunucu üye günlüklerini destekler.
+- **Message Content:** Bot, mesaj tabanlı spam/flood ve büyük harf kontrolleri, sunucu yöneticisinin etkinleştirdiği mesaj düzenleme/silme kayıtları ve mesaj bağlam menülerindeki alıntı/emoji özellikleri için mesaj içeriği alanlarını alıp işleyebilir. İlgili içerik bu özelliklerin çalışması için gerektiğinde işlenir; genel sohbet arşivi oluşturulmaz.
+- **Presence (`GuildPresences`):** Bot bu intenti istemez; kullanıcıların çevrimiçi durumu veya etkinlik bilgisi için erişim kullanmaz.
+
+Bu intentler, gerekli Discord olay ve veri alanlarının alınmasını sağlar; kendi başlarına kalıcı bir sohbet kaydı oluşturmaz.
+
 ## 3. Paylaşım ve üçüncü taraflar
 
 Veriler aşağıdaki durumlarda ilgili hizmetlere iletilebilir:
@@ -85,6 +93,14 @@ The data processed depends on the feature you use:
 - **Tickets, reminders, levels, and economy:** Content, status, counters, and user/server/channel IDs needed to operate the relevant feature.
 - **Media and profile images:** Uploaded conversion files and generated outputs are processed temporarily. Avatars or banners retrieved from Discord for profile or quote-card features are used to create the requested result; no permanent image archive is created.
 - **Technical logs:** Runtime and error logs may contain timestamps, error details, and limited technical context. Safety-filter logs may contain a finding code, time, and relevant user/server IDs, but not submitted text or sensitive values.
+
+### Use of privileged Gateway intents
+
+- **Server Members (`GuildMembers`):** Receives member-join, member-leave, and member-update events to support join/leave announcements, invite matching, and server member logs.
+- **Message Content:** The Bot may receive and process message-content fields for message-based spam/flood and excessive-capitalization checks, message edit/delete logs enabled by server administrators, and quote/emoji features in message context menus. Relevant content is processed as needed for these features; the Bot does not create a general chat archive.
+- **Presence (`GuildPresences`):** The Bot does not request this intent or use access to users’ online status or activity information.
+
+These intents enable receipt of the necessary Discord events and data fields; they do not, by themselves, create a permanent chat record.
 
 ## 3. Sharing and third parties
 
